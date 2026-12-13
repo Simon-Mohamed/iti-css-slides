@@ -1,29 +1,34 @@
-# Welcome to your Lovable project
+# ITI CSS Course Presentation Studio
 
-This project was built with [Lovable](https://lovable.dev).
+An interactive CSS course deck for ITI Menoufia. The source archive includes Batch 1, with 111 slide frames covering CSS fundamentals, text styling, spacing, typography, and color. The later batches mentioned in the source roadmap were not included in the archive.
 
-## Build with Lovable
+## Run locally
 
-Open your project in the [Lovable editor](https://lovable.dev) and keep building.
-
-- **Ship faster**: describe what you want to build and Lovable handles the code.
-- **Stay in sync**: connect the project to GitHub and every change made in Lovable is committed straight to your repository.
-- **Full ownership**: this code is yours. Push to your repository and your changes sync back into Lovable, ready for your next prompt.
-
-## Development
-
-Prefer working locally? You need Node.js and npm — [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating).
-
-```sh
-git clone <this-repository-url>
-cd <repository-name>
-npm i
-npm run dev
+```bash
+bun install
+bun run dev
 ```
 
-## Built with
+Useful checks:
 
-- TanStack Start
-- TypeScript
-- React
-- Tailwind CSS
+```bash
+bun run test
+bun run build
+```
+
+## Presentation controls
+
+- Use the arrow keys or Space to move between frames; Home and End jump to the beginning and end.
+- Press F to enter or leave fullscreen presentation mode.
+- Open **Slides** to jump to a frame, **Share** to copy its URL, and **Print / PDF** for a print-ready deck.
+- The current frame is shareable with `/?slide=N`; the print view is `/?print=1`.
+- On touch screens, swipe left or right to navigate.
+
+## Structure
+
+- `src/routes/index.tsx` — presentation viewer and print view.
+- `src/slides/` — slide definitions, original CSS examples, and shared slide building blocks.
+- `src/slides/slides.tsx` — ordered slide registry; append future batches to keep existing frame numbers stable.
+- `src/styles.css` — the ITI red-and-charcoal design system, slide layouts, viewer, and print styles.
+
+The app is a static presentation: it has no user accounts, saved records, or external service integrations.

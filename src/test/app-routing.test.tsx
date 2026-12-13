@@ -3,6 +3,8 @@ import { createRouter, rootRouteId } from "@tanstack/react-router";
 import { describe, expect, it } from "vitest";
 
 import { routeTree } from "@/routeTree.gen";
+import { parseSlideSearch } from "@/routes/index";
+import { TOTAL_FRAMES } from "@/slides/slides";
 
 // Match routes without running loaders or rendering: loaders may need a server or
 // network the test run lacks, and jsdom never loads the stylesheets React waits on.
@@ -13,5 +15,17 @@ describe("App routing", () => {
     const matches = router.matchRoutes("/");
 
     expect(matches.at(-1)?.routeId).not.toBe(rootRouteId);
+  });
+
+  it("keeps slide 30 available in a shareable URL", () => {
+    expect(parseSlideSearch({ slide: 30 })).toEqual({ slide: 30 });
+  });
+
+  it("renders a non-empty deck of frames", () => {
+    expect(TOTAL_FRAMES).toBeGreaterThan(40);
+  });
+
+  it("returns to slide 1 when a slide URL is invalid", () => {
+    expect(parseSlideSearch({ slide: "not-a-slide" })).toEqual({ slide: 1 });
   });
 });

@@ -1,0 +1,111 @@
+{
+  "source": "code-archive",
+  "archive": "iti-css-slide-studio-master.zip",
+  "capabilities": [
+    {
+      "capability": "code",
+      "source": "React 19 / TanStack Start CSS course slide viewer and 111-frame static slide deck",
+      "outcome": "migrate",
+      "status": "in_progress",
+      "next_action": "Port the viewer, slide content, styling, and supported presentation controls into this Lovable project."
+    },
+    {
+      "capability": "schema",
+      "source": "No application schema or database configuration detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None; the source app is static and needs no application database."
+    },
+    {
+      "capability": "records",
+      "source": "No application data store or record export detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None; there are no existing application records to import."
+    },
+    {
+      "capability": "auth",
+      "source": "No authentication implementation detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None; preserve the public, unauthenticated slide viewer."
+    },
+    {
+      "capability": "auth_identities",
+      "source": "No source auth provider or user identity export detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None; the source app has no accounts to migrate."
+    },
+    {
+      "capability": "authorization",
+      "source": "No role, ownership, or per-user access rules detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None; all slide content is public."
+    },
+    {
+      "capability": "uploaded_file_bytes",
+      "source": "Source archive contains the ITI logo and decorative pattern PNG assets",
+      "outcome": "migrate",
+      "status": "pending",
+      "next_action": "Move the image assets into this project's supported asset storage and verify their use in the viewer."
+    },
+    {
+      "capability": "external_providers",
+      "source": "No third-party service integrations detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "public_endpoints",
+      "source": "No application API endpoints detected; the source server only serves the app",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "callbacks",
+      "source": "No OAuth or other provider callbacks detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "webhooks",
+      "source": "No webhooks detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "schedules",
+      "source": "No scheduled jobs detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "secrets",
+      "source": "No application environment variables or secret names detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None."
+    },
+    {
+      "capability": "cutover",
+      "source": "No existing service or provider cutover detected",
+      "outcome": "not_applicable",
+      "status": "verified",
+      "next_action": "None; this is a static web app migration."
+    },
+    {
+      "capability": "verification",
+      "source": "Migration target project",
+      "outcome": "verify",
+      "status": "pending",
+      "next_action": "Check build output, routes, presentation controls, print view, and imported assets in the running preview."
+    }
+  ]
+}
