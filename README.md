@@ -1,34 +1,21 @@
-# ITI CSS Course Presentation Studio
+# Routes
 
-An interactive CSS course deck for ITI Menoufia. The source archive includes Batch 1, with 111 slide frames covering CSS fundamentals, text styling, spacing, typography, and color. The later batches mentioned in the source roadmap were not included in the archive.
+TanStack Start uses **file-based routing**. Every `.tsx` file in this directory
+defines a route. Do **not** create `src/pages/`, `src/routes/_app/index.tsx`, or
+`app/layout.tsx` — those are Next.js / Remix conventions. The only root layout
+is `src/routes/__root.tsx`.
 
-## Run locally
+## Conventions
 
-```bash
-bun install
-bun run dev
-```
+| File                     | URL                                                     |
+| ------------------------ | ------------------------------------------------------- |
+| `index.tsx`              | `/`                                                     |
+| `about.tsx`              | `/about`                                                |
+| `users/index.tsx`        | `/users`                                                |
+| `users/$id.tsx`          | `/users/:id` (dynamic — bare `$`, no curly braces)      |
+| `posts/{-$category}.tsx` | `/posts/:category?` (optional segment)                  |
+| `files/$.tsx`            | `/files/*` (splat — read via `_splat` param, never `*`) |
+| `_layout.tsx`            | layout route (renders children via `<Outlet />`)        |
+| `__root.tsx`             | app shell — wraps every page; preserve `<Outlet />`     |
 
-Useful checks:
-
-```bash
-bun run test
-bun run build
-```
-
-## Presentation controls
-
-- Use the arrow keys or Space to move between frames; Home and End jump to the beginning and end.
-- Press F to enter or leave fullscreen presentation mode.
-- Open **Slides** to jump to a frame, **Share** to copy its URL, and **Print / PDF** for a print-ready deck.
-- The current frame is shareable with `/?slide=N`; the print view is `/?print=1`.
-- On touch screens, swipe left or right to navigate.
-
-## Structure
-
-- `src/routes/index.tsx` — presentation viewer and print view.
-- `src/slides/` — slide definitions, original CSS examples, and shared slide building blocks.
-- `src/slides/slides.tsx` — ordered slide registry; append future batches to keep existing frame numbers stable.
-- `src/styles.css` — the ITI red-and-charcoal design system, slide layouts, viewer, and print styles.
-
-The app is a static presentation: it has no user accounts, saved records, or external service integrations.
+`routeTree.gen.ts` is auto-generated. Don't edit it by hand.
