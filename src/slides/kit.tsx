@@ -1,5 +1,5 @@
 import type { CSSProperties, ReactNode } from "react";
-import logo from "@/assets/iti-logo.asset.json";
+import logo from "@/assets/logo.png";
 
 export type Tone = "light" | "red" | "ink";
 export const TOTAL_LABEL = "CSS Course · ITI Menoufia";
@@ -47,24 +47,10 @@ export function Slide({
         )}
         {tone === "light" ? (
           <span className="flex h-[60px] items-center rounded-[30px_10px_30px_10px] bg-primary px-7 shadow-[0_14px_30px_-12px_var(--primary)]">
-            <img
-              src={logo.url}
-              alt="ITI"
-              className="h-[38px] w-auto"
-              width={88}
-              height={52}
-              fetchPriority="high"
-            />
+            <img src={logo} alt="ITI" className="h-[38px]" />
           </span>
         ) : (
-          <img
-            src={logo.url}
-            alt="ITI"
-            className="h-[52px] w-auto"
-            width={88}
-            height={52}
-            fetchPriority="high"
-          />
+          <img src={logo} alt="ITI" className="h-[52px]" />
         )}
       </div>
       {bare ? (

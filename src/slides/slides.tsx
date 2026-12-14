@@ -3,6 +3,11 @@ import { BATCH1_TEXT_STYLE } from "./b1-text-style";
 import { BATCH1_TEXT_SPACING } from "./b1-text-spacing";
 import { BATCH1_TEXT_SIZE_FONT } from "./b1-text-size-font";
 import { BATCH1_COLOR } from "./b1-color";
+import { BATCH2_COLOR } from "./b2-color";
+import { BATCH2_SELECTORS_A } from "./b2-sel-a";
+import { BATCH2_SELECTORS_B } from "./b2-sel-b";
+import { BATCH2_SELECTORS_C } from "./b2-sel-c";
+import { BATCH2_SELECTORS_D } from "./b2-sel-d";
 export type { SlideDef } from "./kit";
 import type { SlideDef } from "./kit";
 
@@ -17,6 +22,11 @@ export const SLIDES: SlideDef[] = [
   ...BATCH1_TEXT_SPACING,
   ...BATCH1_TEXT_SIZE_FONT,
   ...BATCH1_COLOR,
+  ...BATCH2_COLOR,
+  ...BATCH2_SELECTORS_A,
+  ...BATCH2_SELECTORS_B,
+  ...BATCH2_SELECTORS_C,
+  ...BATCH2_SELECTORS_D,
 ];
 
 /** One entry per page (build step) of the deck: `?slide=N` is the frame index. */
