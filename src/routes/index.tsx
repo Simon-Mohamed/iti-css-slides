@@ -2,7 +2,9 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { ArrowLeft, ArrowRight, Copy, ListVideo, Maximize, Printer, X } from "lucide-react";
 
-import { FRAMES, SLIDES, TOTAL_FRAMES } from "@/slides/slides";
+
+import { FRAMES, SLIDES, TOTAL_FRAMES } from "@/slides";
+
 
 const DECK_W = 1920;
 const DECK_H = 1080;
