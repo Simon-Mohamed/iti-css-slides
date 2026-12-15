@@ -15,6 +15,9 @@ import { BATCH3_BOX_B } from "./b3-box-b";
 import { BATCH3_BOX_C } from "./b3-box-c";
 import { BATCH3_BOX_D } from "./b3-box-d";
 import { BATCH4_DISPLAY } from "./b4-display";
+import { BATCH5_CONTAINER } from "./b5-container";
+import { BATCH5_WIDTH } from "./b5-width";
+import { BATCH5_HEIGHT_UNITS } from "./b5-height-units";
 
 /**
  * One file per topic group; each source PDF batch appends its files here.
@@ -37,6 +40,9 @@ export const SLIDES: SlideDef[] = [
   ...BATCH3_BOX_C,
   ...BATCH3_BOX_D,
   ...BATCH4_DISPLAY,
+  ...BATCH5_CONTAINER,
+  ...BATCH5_WIDTH,
+  ...BATCH5_HEIGHT_UNITS,
 ];
 
 /** One entry per page (build step) of the deck: `?slide=N` is the frame index. */
