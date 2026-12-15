@@ -3,7 +3,7 @@
 A slide deck for the ITI Menoufia **CSS course**, built as a web app. It shares the ITI identity (logo, red palette, Cairo / DM Sans / JetBrains Mono) but uses its own "Inspector" visual language: box-model colours, selector-style kickers, browser mockups and live previews.
 
 - **Canvas:** 1920×1080, scaled to fit any window
-- **Status:** Batches 1–4 complete (**387 frames**: Batch 1 = frames 1–111, Batch 2 = frames 112–258, Batch 3 = frames 259–374, Batch 4 = frames 375–387)
+- **Status:** Batches 1–5 complete (**465 frames**: Batch 1 = frames 1–111, Batch 2 = frames 112–258, Batch 3 = frames 259–374, Batch 4 = frames 375–387, Batch 5 = frames 388–465; Batch 5 files: `b5-container.tsx`, `b5-width.tsx`, `b5-height-units.tsx`, `kit4.tsx`)
 - **Stack:** TanStack Start, React 19, Tailwind v4, Vite, Vitest
 
 ## Getting started
