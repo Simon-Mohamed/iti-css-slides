@@ -19,6 +19,9 @@ import { BATCH5_CONTAINER } from "./b5-container";
 import { BATCH5_WIDTH } from "./b5-width";
 import { BATCH5_HEIGHT_UNITS } from "./b5-height-units";
 import { BATCH6_REMS_VW_VARS } from "./b6-rems-vw-vars";
+import { BATCH7_A } from "./b7-flex-a";
+import { BATCH7_B } from "./b7-flex-b";
+import { BATCH7_C } from "./b7-flex-c";
 
 /**
  * One file per topic group; each source PDF batch appends its files here.
@@ -45,6 +48,9 @@ export const SLIDES: SlideDef[] = [
   ...BATCH5_WIDTH,
   ...BATCH5_HEIGHT_UNITS,
   ...BATCH6_REMS_VW_VARS,
+  ...BATCH7_A,
+  ...BATCH7_B,
+  ...BATCH7_C,
 ];
 
 /** One entry per page (build step) of the deck: `?slide=N` is the frame index. */
