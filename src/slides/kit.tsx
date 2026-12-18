@@ -22,22 +22,7 @@ export function Slide({
   const cls = tone === "red" ? "slide-red" : tone === "ink" ? "slide-ink" : "";
   return (
     <div className={`slide-content ${cls}`}>
-      {/* layered left edge: three stacked rules = the cascade */}
-      <div className="absolute inset-y-0 left-0 flex">
-        <i
-          className="block h-full w-[18px] bg-primary"
-          style={tone === "red" ? { background: "#fff" } : {}}
-        />
-        <i
-          className="block h-full w-[10px] bg-primary opacity-50"
-          style={tone === "red" ? { background: "#fff" } : {}}
-        />
-        <i
-          className="block h-full w-[4px] bg-primary opacity-25"
-          style={tone === "red" ? { background: "#fff" } : {}}
-        />
-      </div>
-      <div className="absolute inset-x-[110px] top-[48px] z-10 flex items-center justify-between pl-[30px]">
+      <div className="absolute inset-x-[140px] top-[52px] z-10 flex items-center justify-between">
         {module ? (
           <span className="kick">
             <span className="tk-sel">.{module}</span> <span className="tk-pun">{"{"}</span>
@@ -46,7 +31,7 @@ export function Slide({
           <span />
         )}
         {tone === "light" ? (
-          <span className="flex h-[60px] items-center rounded-[30px_10px_30px_10px] bg-primary px-7 shadow-[0_14px_30px_-12px_var(--primary)]">
+          <span className="flex h-[60px] items-center rounded-[14px] bg-primary px-6">
             <img src={logo} alt="ITI" className="h-[38px]" />
           </span>
         ) : (
@@ -56,11 +41,9 @@ export function Slide({
       {bare ? (
         children
       ) : (
-        <div className="absolute inset-x-[140px] bottom-[96px] top-[140px] pl-[10px]">
-          {children}
-        </div>
+        <div className="absolute inset-x-[140px] bottom-[96px] top-[140px]">{children}</div>
       )}
-      <div className="absolute inset-x-[140px] bottom-[34px] flex items-center justify-between pl-[10px] font-mono text-[19px] font-bold tracking-wider opacity-60">
+      <div className="absolute inset-x-[140px] bottom-[38px] flex items-center justify-between font-mono text-[18px] font-semibold tracking-wider opacity-45">
         <span>{TOTAL_LABEL}</span>
         <span>
           <span className="tk-pun">{"}"}</span> {String(n).padStart(3, "0")}
