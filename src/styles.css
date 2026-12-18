@@ -194,11 +194,9 @@
   font-family: var(--font-sans);
   color: var(--foreground);
   background:
-    linear-gradient(var(--grid-line) 1px, transparent 1px) 0 0 / 60px 60px,
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) 0 0 / 60px 60px,
     radial-gradient(
       ellipse 60% 70% at 100% 0%,
-      color-mix(in oklab, var(--primary) 9%, transparent),
+      color-mix(in oklab, var(--primary) 5%, transparent),
       transparent 70%
     ),
     var(--paper);
@@ -207,8 +205,6 @@
   color: var(--ink-foreground);
   --grid-line: oklch(1 0 0 / 0.045);
   background:
-    linear-gradient(var(--grid-line) 1px, transparent 1px) 0 0 / 60px 60px,
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) 0 0 / 60px 60px,
     radial-gradient(
       ellipse 55% 70% at 100% 100%,
       color-mix(in oklab, var(--primary) 38%, transparent),
@@ -221,8 +217,6 @@
   --grid-line: oklch(1 0 0 / 0.07);
   --tk-sel: #fff;
   background:
-    linear-gradient(var(--grid-line) 1px, transparent 1px) 0 0 / 60px 60px,
-    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px) 0 0 / 60px 60px,
     radial-gradient(
       ellipse 70% 90% at 90% 0%,
       color-mix(in oklab, var(--primary) 70%, white),
@@ -384,9 +378,9 @@
 /* panels */
 .panel {
   background: oklch(0.985 0.002 30);
-  border: 2px solid var(--border);
-  border-radius: 56px 20px 20px 20px;
-  box-shadow: 0 40px 70px -36px color-mix(in oklab, var(--primary) 40%, transparent);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: 0 30px 60px -40px oklch(0.2 0.02 20 / 0.35);
   overflow: hidden;
 }
 .slide-ink .panel {
@@ -406,7 +400,7 @@
   letter-spacing: 0.04em;
   background: color-mix(in oklab, var(--primary) 8%, var(--muted));
   color: var(--muted-foreground);
-  border-bottom: 2px solid var(--border);
+  border-bottom: 1px solid var(--border);
 }
 .slide-ink .panel-bar {
   background: oklch(0.3 0.014 20);
@@ -489,10 +483,10 @@
 /* cards */
 .card {
   background: #fff;
-  border: 2px solid var(--border);
-  border-radius: 48px 18px 18px 18px;
+  border: 1px solid var(--border);
+  border-radius: 22px;
   padding: 40px 44px;
-  box-shadow: 0 34px 60px -34px color-mix(in oklab, var(--primary) 35%, transparent);
+  box-shadow: 0 24px 50px -38px oklch(0.2 0.02 20 / 0.3);
 }
 .slide-ink .card {
   background: oklch(0.25 0.012 20);
@@ -704,7 +698,7 @@
   min-width: 0;
   min-height: 0;
   flex: 1 1 auto;
-  padding: 24px;
+  padding: clamp(10px, 3vw, 40px) clamp(10px, 4vw, 64px) 8px;
   touch-action: pan-y;
 }
 .stage-viewport {
@@ -722,33 +716,42 @@
   margin-left: -960px;
   margin-top: -540px;
   transform-origin: center center;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 40px 90px -30px oklch(0 0 0 / 0.7);
 }
 .presentation-controls {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  border-top: 1px solid color-mix(in oklab, var(--ink-foreground) 10%, transparent);
-  padding: 12px 16px;
+  padding: 10px clamp(12px, 4vw, 64px) 14px;
 }
 .deck-btn {
   display: inline-flex;
   align-items: center;
   gap: 8px;
   border-radius: 999px;
-  background: color-mix(in oklab, var(--ink-foreground) 10%, transparent);
-  padding: 8px 16px;
-  font-size: 14px;
+  background: transparent;
+  padding: 8px 14px;
+  font-size: 13px;
   font-weight: 600;
-  color: var(--ink-foreground);
-  transition: background 0.2s;
+  color: color-mix(in oklab, var(--ink-foreground) 78%, transparent);
+  transition:
+    background 0.2s,
+    color 0.2s;
   cursor: pointer;
 }
 .deck-btn:hover:not(:disabled) {
-  background: var(--primary);
+  background: color-mix(in oklab, var(--ink-foreground) 12%, transparent);
+  color: var(--ink-foreground);
+}
+.deck-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 2px;
 }
 .deck-btn:disabled {
-  opacity: 0.35;
+  opacity: 0.3;
   cursor: default;
 }
 .deck-btn.is-icon {
@@ -756,12 +759,16 @@
   width: 40px;
   justify-content: center;
   padding: 0;
+  border: 1px solid color-mix(in oklab, var(--ink-foreground) 16%, transparent);
 }
 .deck-btn.is-primary {
   background: var(--primary);
+  color: #fff;
+  padding: 9px 18px;
 }
-.deck-btn.is-primary:hover {
+.deck-btn.is-primary:hover:not(:disabled) {
   background: var(--primary-deep);
+  color: #fff;
 }
 .deck-btn svg {
   height: 16px;
@@ -778,12 +785,17 @@
   align-items: center;
   gap: 8px;
   font-family: var(--font-mono);
-  font-size: 14px;
-  color: color-mix(in oklab, var(--ink-foreground) 70%, transparent);
+  font-size: 13px;
+  letter-spacing: 0.06em;
+  color: color-mix(in oklab, var(--ink-foreground) 60%, transparent);
   font-variant-numeric: tabular-nums;
 }
 .presentation-progress {
-  height: 4px;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 10;
+  height: 3px;
   background: var(--primary);
   transition: width 0.25s;
 }
@@ -871,10 +883,20 @@
 .presentation-shell:fullscreen .presentation-stage {
   padding: 0;
 }
+.presentation-shell:fullscreen .deck-scaler {
+  border-radius: 0;
+  box-shadow: none;
+}
+.presentation-shell:fullscreen .presentation-progress {
+  display: none;
+}
 
 @media (max-width: 640px) {
   .presentation-stage {
-    padding: 10px;
+    padding: 10px 10px 4px;
+  }
+  .deck-scaler {
+    border-radius: 10px;
   }
   .action-label {
     display: none;
@@ -1036,7 +1058,7 @@
   --tk-attr: oklch(0.8 0.12 305);
   --tk-tag: oklch(0.79 0.11 240);
   --tk-pun: oklch(0.75 0.01 20);
-  box-shadow: 0 40px 80px -30px oklch(0 0 0 / 0.55);
+  box-shadow: 0 30px 60px -36px oklch(0 0 0 / 0.5);
 }
 .panel.dk .code,
 .slide-red .panel .code {
