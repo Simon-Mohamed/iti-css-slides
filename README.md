@@ -3,7 +3,7 @@
 A slide deck for the ITI Menoufia **CSS course**, built as a web app. It shares the ITI identity (logo, red palette, Cairo / DM Sans / JetBrains Mono) but uses its own "Inspector" visual language: box-model colours, selector-style kickers, browser mockups and live previews.
 
 - **Canvas:** 1920×1080, scaled to fit any window
-- **Status:** Batches 1–8 complete (**580 frames**: Batch 1 = frames 1–111, Batch 2 = frames 112–258, Batch 3 = frames 259–374, Batch 4 = frames 375–387, Batch 5 = frames 388–465, Batch 6 = frames 466–488, Batch 7 = frames 489–569; Batch 5 files: `b5-container.tsx`, `b5-width.tsx`, `b5-height-units.tsx`, `kit4.tsx`; Batch 6 file: `b6-rems-vw-vars.tsx`; Batch 7 files: `b7-flex-a.tsx`, `b7-flex-b.tsx`, `b7-flex-c.tsx`, `b7-mocks.tsx`, `kit5.tsx`)
+- **Status:** Batches 1–9 complete (**672 frames**: Batch 1 = frames 1–111, Batch 2 = frames 112–258, Batch 3 = frames 259–374, Batch 4 = frames 375–387, Batch 5 = frames 388–465, Batch 6 = frames 466–488, Batch 7 = frames 489–569, Batch 8 = frames 570–580, Batch 9 = frames 581–672; Batch 5 files: `b5-container.tsx`, `b5-width.tsx`, `b5-height-units.tsx`, `kit4.tsx`; Batch 6 file: `b6-rems-vw-vars.tsx`; Batch 7 files: `b7-flex-a.tsx`, `b7-flex-b.tsx`, `b7-flex-c.tsx`, `b7-mocks.tsx`, `kit5.tsx`; Batch 8 file: `b8-flex-children.tsx`; Batch 9 files: `b9-a.tsx` … `b9-f.tsx`, `kit6.tsx`)
 - **Stack:** TanStack Start, React 19, Tailwind v4, Vite, Vitest
 
 ## Getting started

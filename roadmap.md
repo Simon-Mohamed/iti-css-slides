@@ -8,5 +8,6 @@
 - [x] Batch 6 — source slides 348–368 (21 PDF pages, 23 frames, 466–488): rems, ems, CSS units summary, vw & vh, CSS functions, CSS variables, `:root`, `calc()`.
 - [x] Batch 7 — source slides 369–449 (81 PDF pages, 81 frames, 489–569): Flexbox module — variables + calc, intro, flex direction, normal flow vs flexbox, justify-content, align-items, gap, nested flexbox, centering, Flex children opener. The file name says 369–460 but slides 450–460 are not in the PDF.
 - [x] Batch 8 — frames 570–580: flex item properties (flex-grow, flex-shrink, align-self, order) and the "Flex wrap & align content" opener (`b8-flex-children.tsx`)
-- [ ] Batch 9 — continues with Part 8 (flex-wrap, align-content, CSS Grid)
+- [x] Batch 9 — frames 581–672: flex-wrap and align-content, CSS Grid, Responsive Design (media queries, breakpoints, CSS vs physical pixels) and the start of Positioning (`b9-a.tsx` … `b9-f.tsx`, `kit6.tsx`)
+- [ ] Batch 10 — Part 9 (continues Positioning: absolute, fixed, sticky)
 - [ ] Later batches — append new `bN-*.tsx` files to `src/slides/slides.tsx`.

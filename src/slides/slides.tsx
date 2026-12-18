@@ -23,6 +23,12 @@ import { BATCH7_A } from "./b7-flex-a";
 import { BATCH7_B } from "./b7-flex-b";
 import { BATCH7_C } from "./b7-flex-c";
 import { BATCH8_FLEX_CHILDREN } from "./b8-flex-children";
+import { BATCH9_A } from "./b9-a";
+import { BATCH9_B } from "./b9-b";
+import { BATCH9_C } from "./b9-c";
+import { BATCH9_D1 } from "./b9-d";
+import { BATCH9_E } from "./b9-e";
+import { BATCH9_F } from "./b9-f";
 
 /**
  * One file per topic group; each source PDF batch appends its files here.
@@ -53,6 +59,12 @@ export const SLIDES: SlideDef[] = [
   ...BATCH7_B,
   ...BATCH7_C,
   ...BATCH8_FLEX_CHILDREN,
+  ...BATCH9_A,
+  ...BATCH9_B,
+  ...BATCH9_C,
+  ...BATCH9_D1,
+  ...BATCH9_E,
+  ...BATCH9_F,
 ];
 
 /** One entry per page (build step) of the deck: `?slide=N` is the frame index. */
