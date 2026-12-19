@@ -76,9 +76,6 @@ export const SECTIONS: { name: string; ranges: Range[] }[] = [
       [11, 12],
       [261, 271],
       [284, 297],
-      [409, 409],
-      [411, 421],
-      [423, 443],
       [298, 314],
       [358, 374],
       [394, 408],
@@ -120,6 +117,14 @@ export const HIDDEN: { name: string; ranges: Range[] }[] = [
   {
     name: 'Removed slide "Expectations with CSS" (former position 11)',
     ranges: [[26, 26]],
+  },
+  {
+    name: "Max / min width and height (hidden by request)",
+    ranges: [
+      [409, 409],
+      [411, 421],
+      [423, 443],
+    ],
   },
   {
     name: "Selectors opener and range overview (lists deferred topics)",
