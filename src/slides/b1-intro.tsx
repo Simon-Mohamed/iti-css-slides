@@ -149,8 +149,10 @@ const whatIs: SlideDef = {
         </Title>
         <div className="mt-10 grid grid-cols-3 gap-10">
           {cols.map((c, i) => {
-            const on = step === i + 1;
-            const seen = step >= i + 1;
+            // The words are revealed in teaching order: Sheets, Style, Cascading.
+            const at = 3 - i;
+            const on = step === at;
+            const seen = step >= at;
             return (
               <div
                 key={i}
@@ -179,7 +181,7 @@ const whatIs: SlideDef = {
           })}
         </div>
         {step === 1 && (
-          <Pin x={420} y={150} kind="ink" className="fade-in !text-[24px]">
+          <Pin x={1160} y={150} kind="ink" className="fade-in !text-[24px]">
             a bit of theory to get through
           </Pin>
         )}
