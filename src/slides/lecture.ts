@@ -20,7 +20,6 @@ export const SECTIONS: { name: string; ranges: Range[] }[] = [
       [4, 4],
       [8, 10],
       [5, 7],
-      [26, 26],
     ],
   },
   {
@@ -117,6 +116,10 @@ export const HIDDEN: { name: string; ranges: Range[] }[] = [
       [410, 410],
       [422, 422],
     ],
+  },
+  {
+    name: 'Removed slide "Expectations with CSS" (former position 11)',
+    ranges: [[26, 26]],
   },
   {
     name: "Selectors opener and range overview (lists deferred topics)",
