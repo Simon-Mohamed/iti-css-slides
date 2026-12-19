@@ -11,6 +11,8 @@ import {
   MapPin,
   Layers,
   Wind,
+  Image as ImageIcon,
+  WrapText,
 } from "lucide-react";
 import {
   Arrow,
@@ -170,35 +172,40 @@ const cover: SlideDef = {
   ),
 };
 
+const COURSE_TOPICS = [
+  { n: "01", name: "Introduction to CSS", Icon: Braces },
+  { n: "02", name: "CSS Text", Icon: Type },
+  { n: "03", name: "CSS Box Model", Icon: SquareDashed },
+  { n: "04", name: "CSS Units", Icon: Ruler },
+  { n: "05", name: "Background", Icon: ImageIcon },
+  { n: "06", name: "Float", Icon: WrapText },
+  { n: "07", name: "CSS Selectors", Icon: MousePointerClick },
+];
+
 const courseMap: SlideDef = {
   title: "The CSS course",
   steps: 1,
   render: (_s, n) => (
     <Slide tone="ink" module="css-course" n={n}>
-      <Title lead="Twelve modules, from your first rule to production layouts. These slides cover the first two.">
-        The CSS course
-      </Title>
-      <div className="mt-12 grid grid-cols-6 gap-6">
-        {MODULES.map(({ n: num, name, Icon }, i) => {
-          const on = i < 2;
-          return (
-            <div
-              key={num}
-              className={`card fade-in !p-7 ${on ? "is-on" : ""}`}
-              style={{ animationDelay: `${i * 0.04}s`, opacity: on ? 1 : 0.62 }}
-            >
-              <div className="flex items-center justify-between">
-                <span className="mono text-[24px] font-bold opacity-60">{num}</span>
-                <span className={on ? "text-primary" : "opacity-70"}>
-                  <Icon size={ICON - 18} strokeWidth={1.8} />
-                </span>
-              </div>
-              <div className="mt-8 font-display text-[34px] font-extrabold leading-[1.1]">
-                {name}
-              </div>
+      <Title lead="Seven topics, from your first rule to page layout.">The CSS course</Title>
+      <div className="mt-12 grid grid-cols-4 gap-8">
+        {COURSE_TOPICS.map(({ n: num, name, Icon }, i) => (
+          <div
+            key={num}
+            className={`card fade-in !p-9 ${i === 0 ? "is-on" : ""}`}
+            style={{ animationDelay: `${i * 0.05}s` }}
+          >
+            <div className="flex items-center justify-between">
+              <span className="mono text-[26px] font-bold opacity-60">{num}</span>
+              <span className="text-primary">
+                <Icon size={ICON - 8} strokeWidth={1.8} />
+              </span>
             </div>
-          );
-        })}
+            <div className="mt-10 font-display text-[44px] font-extrabold leading-[1.1]">
+              {name}
+            </div>
+          </div>
+        ))}
       </div>
     </Slide>
   ),
