@@ -10,6 +10,7 @@ import { BATCH2_SELECTORS_C } from "./b2-sel-c";
 import { BATCH2_SELECTORS_D } from "./b2-sel-d";
 export type { SlideDef } from "./kit";
 import type { SlideDef } from "./kit";
+import { SECTIONS, expand } from "./lecture";
 import { BATCH3_BOX_A } from "./b3-box-a";
 import { BATCH3_BOX_B } from "./b3-box-b";
 import { BATCH3_BOX_C } from "./b3-box-c";
@@ -67,8 +68,14 @@ export const SLIDES: SlideDef[] = [
   ...BATCH9_F,
 ];
 
-/** One entry per page (build step) of the deck: `?slide=N` is the frame index. */
-export const FRAMES = SLIDES.flatMap((slide, index) =>
+/** Every frame in its ORIGINAL order (frame number = index + 1). Never reordered. */
+export const ALL_FRAMES = SLIDES.flatMap((slide, index) =>
   Array.from({ length: slide.steps }, (_, step) => ({ slide: index, step })),
 );
+
+/** The active lecture: frames picked and ordered by the manifest in `lecture.ts`. */
+export const FRAMES = SECTIONS.flatMap((section) => expand(section.ranges)).map((orig) => ({
+  ...ALL_FRAMES[orig - 1]!,
+  orig,
+}));
 export const TOTAL_FRAMES = FRAMES.length;
