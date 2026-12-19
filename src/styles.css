@@ -955,7 +955,7 @@
   }
 }
 
-/* ---------- live mocks: Quill + Dan's list (original, drawn in CSS) ---------- */
+/* ---------- live mocks: Fernly + Maya’s list (original, drawn in CSS) ---------- */
 .qm {
   font-family: "Poppins", var(--font-sans);
   color: #1f2230;
@@ -1138,4 +1138,140 @@
   top: auto;
   bottom: -54px;
   transform: none;
+}
+
+/* ---------- final additions: cover, float and background demos, closing slide ---------- */
+@keyframes bgpos {
+  from {
+    background-position: var(--from);
+  }
+  to {
+    background-position: var(--to);
+  }
+}
+@keyframes bgsize {
+  from {
+    background-size: var(--from);
+  }
+  to {
+    background-size: var(--to);
+  }
+}
+@keyframes drift-x {
+  to {
+    background-position: 64px 0;
+  }
+}
+@keyframes drift-y {
+  to {
+    background-position: 0 64px;
+  }
+}
+@keyframes drift-xy {
+  to {
+    background-position: 64px 64px;
+  }
+}
+@keyframes bob {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+@keyframes morph-out {
+  0%,
+  8% {
+    opacity: 1;
+  }
+  35%,
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes morph-in {
+  0%,
+  8% {
+    opacity: 0;
+  }
+  35%,
+  92% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+@keyframes type-in {
+  from {
+    clip-path: inset(0 100% 0 0);
+  }
+  to {
+    clip-path: inset(0 0 0 0);
+  }
+}
+@keyframes sweep {
+  from {
+    transform: translateX(-120%);
+  }
+  to {
+    transform: translateX(220%);
+  }
+}
+.anim-bgpos {
+  animation: bgpos 0.9s cubic-bezier(0.3, 0.8, 0.2, 1) both;
+}
+.anim-bgsize {
+  animation: bgsize 0.9s cubic-bezier(0.3, 0.8, 0.2, 1) both;
+}
+.loop-drift-x {
+  animation: drift-x 2.4s linear infinite;
+}
+.loop-drift-y {
+  animation: drift-y 2.4s linear infinite;
+}
+.loop-drift-xy {
+  animation: drift-xy 2.4s linear infinite;
+}
+.loop-bob {
+  animation: bob 5s ease-in-out infinite;
+}
+.loop-morph-out {
+  animation: morph-out 7s ease-in-out infinite;
+}
+.loop-morph-in {
+  animation: morph-in 7s ease-in-out infinite;
+}
+.type-in {
+  animation: type-in 1.2s steps(24) both;
+}
+.sweep {
+  animation: sweep 3.2s ease-in-out infinite;
+}
+@media print {
+  .loop-drift-x,
+  .loop-drift-y,
+  .loop-drift-xy,
+  .loop-bob,
+  .loop-morph-out,
+  .loop-morph-in,
+  .sweep {
+    animation: none !important;
+  }
+  .loop-morph-out {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .loop-drift-x,
+  .loop-drift-y,
+  .loop-drift-xy,
+  .loop-bob,
+  .loop-morph-out,
+  .loop-morph-in,
+  .sweep {
+    animation: none;
+  }
 }

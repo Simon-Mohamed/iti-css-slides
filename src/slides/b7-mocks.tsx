@@ -145,7 +145,7 @@ export function Hero({
   );
 }
 
-/** Quill header (logo left, Login / Register right). */
+/** Fernly header (logo left, Login / Register right). */
 export function QNav({
   box = false,
   items = false,
@@ -167,7 +167,7 @@ export function QNav({
         ...style,
       }}
     >
-      <span style={{ ...it(), fontWeight: 800, fontSize: 24, color: "#4c6ef5" }}>Quill</span>
+      <span style={{ ...it(), fontWeight: 800, fontSize: 24, color: "#4c6ef5" }}>Fernly</span>
       <span style={{ ...it(), display: "flex", gap: 12 }}>
         <Btn kind="outline" accent="#4c6ef5" style={{ padding: "6px 16px", fontSize: 15 }}>
           Login
@@ -180,20 +180,20 @@ export function QNav({
   );
 }
 
-/** Quill hero text block. */
+/** Fernly hero text block. */
 export function QHero({ mt = 60 }: { mt?: number }) {
   return (
     <div style={{ marginTop: mt, textAlign: "center", color: "#212529" }}>
       <div style={{ fontSize: 54, fontWeight: 800, lineHeight: 1.1 }}>
         <span style={{ background: "#9775fa", color: "#fff", padding: "0 10px" }}>
-          Mindful living
+          Happier plants
         </span>{" "}
         for the
         <br />
-        digital world
+        busy home
       </div>
       <div style={{ fontSize: 16, color: "#495057", marginTop: 14 }}>
-        The ultimate bullet journal app to document, reflect, and embrace your personal journey
+        The ultimate plant care app to track, water, and grow your indoor garden
       </div>
       <div style={{ display: "flex", gap: 12, justifyContent: "center", marginTop: 18 }}>
         <Btn style={{ padding: "6px 16px", fontSize: 15 }}>Get Started</Btn>
@@ -205,7 +205,7 @@ export function QHero({ mt = 60 }: { mt?: number }) {
   );
 }
 
-/** Quill call-to-action banner + footer. */
+/** Fernly call-to-action banner + footer. */
 export function QBottom({
   cta = false,
   ctaPad = false,
@@ -280,7 +280,7 @@ export function QBottom({
           ...o(footer, FX.purple),
         }}
       >
-        <span style={{ ...row(), color: "#4c6ef5", fontWeight: 800, fontSize: 20 }}>Quill</span>
+        <span style={{ ...row(), color: "#4c6ef5", fontWeight: 800, fontSize: 20 }}>Fernly</span>
         <span style={{ ...row(), letterSpacing: 8 }}>● ● ● ● ●</span>
         <span style={{ ...row(), display: "flex", gap: 18 }}>
           <span>Home</span>

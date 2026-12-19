@@ -40,13 +40,14 @@ export const SECTIONS: { name: string; ranges: Range[] }[] = [
   { name: "5 · Selector specificity", ranges: [[214, 228]] },
   {
     name: "6 · Text and typography",
-    // CSS Text, font-weight, text-decoration, font-style, text-transform, list-style, Quill recap,
+    // CSS Text, font-weight, text-decoration, font-style, text-transform, list-style, Fernly recap,
     // text-align (+ parent/child), inheritance, line-height, letter-spacing, font-size
     ranges: [
       [35, 58],
       [59, 63],
       [240, 242],
-      [229, 239],
+      [229, 229],
+      [231, 239],
       [64, 74],
       [75, 84],
     ],
@@ -61,7 +62,7 @@ export const SECTIONS: { name: string; ranges: Range[] }[] = [
   },
   {
     name: "8 · Colors",
-    // color … color guidance · background color · Quill colors and style guide
+    // color … color guidance · background color · Fernly colors and style guide
     ranges: [
       [106, 133],
       [272, 283],
@@ -76,7 +77,9 @@ export const SECTIONS: { name: string; ranges: Range[] }[] = [
       [11, 12],
       [261, 271],
       [284, 297],
-      [409, 443],
+      [409, 409],
+      [411, 421],
+      [423, 443],
       [298, 314],
       [358, 374],
       [394, 408],
@@ -90,8 +93,8 @@ export const SECTIONS: { name: string; ranges: Range[] }[] = [
       [13, 17],
     ],
   },
-  { name: "11 · Float", ranges: [] },
-  { name: "12 · Background images", ranges: [] },
+  { name: "11 · Float", ranges: [[673, 681]] },
+  { name: "12 · Background images", ranges: [[682, 699]] },
   {
     name: "13 · Remaining basic selectors",
     // type selector · grouping selectors · universal selector
@@ -102,10 +105,19 @@ export const SECTIONS: { name: string; ranges: Range[] }[] = [
       [243, 248],
     ],
   },
+  { name: "14 · Thank you", ranges: [[700, 700]] },
 ];
 
 /** Deferred for a later lecture. Kept in the source, not shown. */
 export const HIDDEN: { name: string; ranges: Range[] }[] = [
+  {
+    name: 'Removed "More difficult" slides (former positions 100, 271, 283)',
+    ranges: [
+      [230, 230],
+      [410, 410],
+      [422, 422],
+    ],
+  },
   {
     name: "Selectors opener and range overview (lists deferred topics)",
     ranges: [

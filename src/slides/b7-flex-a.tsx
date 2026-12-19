@@ -481,8 +481,8 @@ function NF({
         ) : (
           <span style={{ ...itm(FX.orange), display: "inline-block", width: 90, height: 34 }} />
         ))}
-      {blk("Mindful living for the digital world", true)}
-      {blk("The ultimate bullet journal app")}
+      {blk("Happier plants for the busy home", true)}
+      {blk("The ultimate plant care app")}
       {flex ? (
         <>
           {blk("Get started")}

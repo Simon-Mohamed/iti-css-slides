@@ -3,7 +3,7 @@ import { Chip, Decl, Panel, Slide, Title, Win } from "./kit";
 import type { SlideDef } from "./kit";
 import { CodeX, SectionOpener2 } from "./kit2";
 import { BOX, BoxDiagram, Dim } from "./kit3";
-import { QuillCta, QuillFeature, QuillHero } from "./mocks";
+import { FernlyCta, FernlyFeature, FernlyHero } from "./mocks";
 import type { Marks } from "./mocks";
 
 const MOD = "css-box-model";
@@ -18,7 +18,7 @@ function Over({ children, h = 520 }: { children: React.ReactNode; h?: number }) 
     </div>
   );
 }
-function QWin({ children, url = "quill.app" }: { children: React.ReactNode; url?: string }) {
+function QWin({ children, url = "fernly.app" }: { children: React.ReactNode; url?: string }) {
   return (
     <Win url={url} className="absolute bottom-0 left-0" style={{ width: 1500, height: 572 }}>
       {children}
@@ -367,11 +367,11 @@ const inlineGuide: SlideDef = {
   },
 };
 
-const quillWh: SlideDef = {
-  title: "Quill homepage — width & height",
+const fernlyWh: SlideDef = {
+  title: "Fernly homepage — width & height",
   steps: 3,
   render: (step, n) => (
-    <Slide tone="light" module="quill-homepage" n={n}>
+    <Slide tone="light" module="fernly-homepage" n={n}>
       <Title
         size="md"
         lead={
@@ -382,24 +382,24 @@ const quillWh: SlideDef = {
           ][step]
         }
       >
-        Quill homepage
+        Fernly homepage
       </Title>
       <QWin>
         {step === 0 && (
           <Over>
-            <QuillHero m={{ mark: ["logo"], notes: { logo: "100px" }, below: ["logo"] }} />
+            <FernlyHero m={{ mark: ["logo"], notes: { logo: "100px" }, below: ["logo"] }} />
             <Dim x={250} y={14} len={100} label="100px" />
           </Over>
         )}
         {step === 1 && (
           <Over>
-            <QuillFeature m={{}} />
+            <FernlyFeature m={{}} />
             <Dim x={965} y={172} len={280} label="width: 280px" />
           </Over>
         )}
         {step === 2 && (
           <Over>
-            <QuillCta m={{}} />
+            <FernlyCta m={{}} />
             <Dim x={370} y={40} len={760} label="width: 760px" />
             <Dim x={1160} y={56} len={214} dir="v" label="content + padding" labelSide="right" />
           </Over>
@@ -709,8 +709,8 @@ const padGuide: SlideDef = {
   ),
 };
 
-const quillPad: SlideDef = {
-  title: "Quill homepage — padding",
+const fernlyPad: SlideDef = {
+  title: "Fernly homepage — padding",
   steps: 3,
   render: (step, n) => {
     const m: Marks[] = [
@@ -723,7 +723,7 @@ const quillPad: SlideDef = {
       { mark: ["ctab"], notes: { ctab: "padding" }, below: ["ctab"] },
     ];
     return (
-      <Slide tone="light" module="quill-homepage" n={n}>
+      <Slide tone="light" module="fernly-homepage" n={n}>
         <Title
           size="md"
           lead={
@@ -734,12 +734,12 @@ const quillPad: SlideDef = {
             ][step]
           }
         >
-          Quill homepage
+          Fernly homepage
         </Title>
         <QWin>
-          {step === 0 && <QuillHero m={m[0]!} />}
-          {step === 1 && <QuillFeature m={m[1]!} />}
-          {step === 2 && <QuillCta m={m[2]!} />}
+          {step === 0 && <FernlyHero m={m[0]!} />}
+          {step === 1 && <FernlyFeature m={m[1]!} />}
+          {step === 2 && <FernlyCta m={m[2]!} />}
         </QWin>
       </Slide>
     );
@@ -754,11 +754,11 @@ export const BATCH3_BOX_B: SlideDef[] = [
   whProps,
   blockGuide,
   inlineGuide,
-  quillWh,
+  fernlyWh,
   padOpener,
   padWhat,
   padLong,
   padShort,
   padGuide,
-  quillPad,
+  fernlyPad,
 ];

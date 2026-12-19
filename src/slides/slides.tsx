@@ -30,6 +30,7 @@ import { BATCH9_C } from "./b9-c";
 import { BATCH9_D1 } from "./b9-d";
 import { BATCH9_E } from "./b9-e";
 import { BATCH9_F } from "./b9-f";
+import { LEC_BG, LEC_END, LEC_FLOAT } from "./lec-new";
 
 /**
  * One file per topic group; each source PDF batch appends its files here.
@@ -66,6 +67,9 @@ export const SLIDES: SlideDef[] = [
   ...BATCH9_D1,
   ...BATCH9_E,
   ...BATCH9_F,
+  ...LEC_FLOAT,
+  ...LEC_BG,
+  ...LEC_END,
 ];
 
 /** Every frame in its ORIGINAL order (frame number = index + 1). Never reordered. */

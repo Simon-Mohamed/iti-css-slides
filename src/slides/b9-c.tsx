@@ -697,21 +697,21 @@ const alignItems: SlideDef = {
   ),
 };
 
-/* ---------- 54. Quill homepage: place image ---------- */
-const quillPlace: SlideDef = {
-  title: "Quill homepage (placing)",
+/* ---------- 54. Fernly homepage: place image ---------- */
+const fernlyPlace: SlideDef = {
+  title: "Fernly homepage (placing)",
   steps: 1,
   render: (_s, n) => {
     const rows = [
-      ["Write all your journals in a few clicks", "text"],
+      ["Care for all your plants in a few taps", "text"],
       ["", "img"],
       ["", "img"],
       ["Beautifully displayed and neatly organised", "text"],
-      ["Create and reflect from anywhere in the world", "text"],
+      ["Water and track from anywhere in the world", "text"],
       ["", "img"],
     ];
     return (
-      <S n={n} z={1} module={GRID} title="Quill homepage" lead="">
+      <S n={n} z={1} module={GRID} title="Fernly homepage" lead="">
         <div className="relative flex justify-center" style={{ height: 600 }}>
           <GridBox
             cols={[420, 420]}
@@ -764,5 +764,5 @@ export const BATCH9_C: SlideDef[] = [
   spanSlide("rows"),
   spanGuide,
   alignItems,
-  quillPlace,
+  fernlyPlace,
 ];

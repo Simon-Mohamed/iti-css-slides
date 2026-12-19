@@ -340,13 +340,13 @@ export function Ledgerly({
   );
 }
 
-/** Quill "My Journals" page. 1500 × 560. */
-export function QuillJournals({ m = {} }: { m?: Marks }) {
+/** Fernly "My Plants" page. 1500 × 560. */
+export function FernlyPlants({ m = {} }: { m?: Marks }) {
   const J = [
-    ["Career Path Reflection", "2nd December 2023", "#d0ebff"],
-    ["AI Idea", "12th December 2023", "#ffe8cc"],
-    ["Public Speaking", "14th December 2023", "#e5dbff"],
-    ["Unhealthy Eating", "18th December 2023", "#ffe8cc"],
+    ["Monstera", "Watered 2 days ago", "#d0ebff"],
+    ["Snake Plant", "Watered today", "#ffe8cc"],
+    ["Peace Lily", "Water tomorrow", "#e5dbff"],
+    ["Fiddle Leaf", "Water in 5 days", "#ffe8cc"],
   ];
   return (
     <div
@@ -368,7 +368,7 @@ export function QuillJournals({ m = {} }: { m?: Marks }) {
       >
         <span style={{ display: "inline-flex", gap: 8, alignItems: "center" }}>
           <Feather size={26} />
-          <b style={{ fontSize: 20, color: "#1c7ed6" }}>Quill</b>
+          <b style={{ fontSize: 20, color: "#1c7ed6" }}>Fernly</b>
         </span>
         <span style={{ display: "flex", gap: 20, color: "#495057", fontSize: 16 }}>
           <span>Home</span>
@@ -387,7 +387,7 @@ export function QuillJournals({ m = {} }: { m?: Marks }) {
           {...mk(m, "title")}
           style={{ fontSize: 26, fontWeight: 600, color: "#212529", padding: 3 }}
         >
-          My Journals
+          My Plants
         </b>
         <span
           {...mk(m, "create")}
@@ -400,7 +400,7 @@ export function QuillJournals({ m = {} }: { m?: Marks }) {
             borderRadius: 8,
           }}
         >
-          Create Journal
+          Add Plant
         </span>
       </div>
       <div

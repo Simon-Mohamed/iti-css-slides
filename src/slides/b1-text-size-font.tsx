@@ -1,7 +1,7 @@
 import { Ruler } from "lucide-react";
 import { Chip, Code, Decl, SectionOpener, Slide, Title, Win } from "./kit";
 import type { SlideDef } from "./kit";
-import { Hero, QuillCta, QuillFeature, QuillHero } from "./mocks";
+import { Hero, FernlyCta, FernlyFeature, FernlyHero } from "./mocks";
 
 const sizeSec: SlideDef = {
   title: "Text size",
@@ -260,7 +260,7 @@ const typeScale: SlideDef = {
               className="font-display font-extrabold leading-tight"
               style={{ fontSize: px, color: "oklch(0.78 0.12 300)" }}
             >
-              Welcome to Quill
+              Welcome to Fernly
             </span>
           </div>
         ))}
@@ -276,21 +276,21 @@ const typeScale: SlideDef = {
   ),
 };
 
-const quillSizes: SlideDef = {
-  title: "Quill homepage: font-size",
+const fernlySizes: SlideDef = {
+  title: "Fernly homepage: font-size",
   steps: 3,
   render: (step, n) => (
-    <Slide tone="light" module="quill-homepage" n={n}>
+    <Slide tone="light" module="fernly-homepage" n={n}>
       <Title size="sm" lead="Sizes pulled from the type scale.">
-        Quill homepage
+        Fernly homepage
       </Title>
       <Win
-        url="quill.app"
+        url="fernly.app"
         className="absolute bottom-0 left-0"
         style={{ width: 1500, height: 572 }}
       >
         {step === 0 && (
-          <QuillHero
+          <FernlyHero
             m={{
               mark: ["h1", "p", "navbtns", "ctas"],
               notes: { h1: "62px", p: "20px", navbtns: "16px", ctas: "16px" },
@@ -298,7 +298,7 @@ const quillSizes: SlideDef = {
           />
         )}
         {step === 1 && (
-          <QuillFeature
+          <FernlyFeature
             m={{
               mark: ["head", "sub", "para"],
               notes: { head: "48px", sub: "40px", para: "20px" },
@@ -306,7 +306,7 @@ const quillSizes: SlideDef = {
           />
         )}
         {step === 2 && (
-          <QuillCta
+          <FernlyCta
             m={{
               mark: ["ctah", "ctab", "foot", "made"],
               notes: { ctah: "48px", ctab: "16px", foot: "16px", made: "12px" },
@@ -691,20 +691,20 @@ const gfonts: SlideDef = {
   ),
 };
 
-const quillFont: SlideDef = {
-  title: "Quill homepage: font-family",
+const fernlyFont: SlideDef = {
+  title: "Fernly homepage: font-family",
   steps: 1,
   render: (_s, n) => (
-    <Slide tone="light" module="quill-homepage" n={n}>
+    <Slide tone="light" module="fernly-homepage" n={n}>
       <Title size="sm" lead="One typeface across the whole page.">
-        Quill homepage
+        Fernly homepage
       </Title>
       <Win
-        url="quill.app"
+        url="fernly.app"
         className="absolute bottom-0 left-0"
         style={{ width: 1500, height: 572 }}
       >
-        <QuillHero
+        <FernlyHero
           m={{
             mark: ["h1", "p", "navbtns", "ctas"],
             notes: { h1: "Poppins", p: "Poppins", navbtns: "Poppins", ctas: "Poppins" },
@@ -722,12 +722,12 @@ export const BATCH1_TEXT_SIZE_FONT: SlideDef[] = [
   pixels,
   sizeGuide,
   typeScale,
-  quillSizes,
+  fernlySizes,
   fontSec,
   typefaces,
   faceUses,
   family,
   fontGuide,
   gfonts,
-  quillFont,
+  fernlyFont,
 ];
