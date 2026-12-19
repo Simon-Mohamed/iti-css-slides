@@ -3,13 +3,13 @@ import { Chip, Decl, Panel, Slide, Title } from "./kit";
 import type { SlideDef } from "./kit";
 import { CodeX, SectionOpener2 } from "./kit2";
 import { Note, SiteMock, SiteWin } from "./kit4";
-import { QuillCta, QuillFeature, QuillHero } from "./mocks";
+import { FernlyCta, FernlyFeature, FernlyHero } from "./mocks";
 
 const MOD = "css-box-model";
 const PURPLE = "#9775fa";
 const RED = "#ff6b6b";
 const GREEN = "#51cf66";
-const QWIN = { quill: "quill.app" } as const;
+const QWIN = { fernly: "fernly.app" } as const;
 
 /* =============== Display guidance (source 277–282) =============== */
 const dispGuideA: SlideDef = {
@@ -141,11 +141,11 @@ const replaced: SlideDef = {
   ),
 };
 
-const quillDisp: SlideDef = {
-  title: "Quill homepage — inline-block",
+const fernlyDisp: SlideDef = {
+  title: "Fernly homepage — inline-block",
   steps: 3,
   render: (step, n) => (
-    <Slide tone="light" module="quill-homepage" n={n}>
+    <Slide tone="light" module="fernly-homepage" n={n}>
       <Title
         size="md"
         lead={
@@ -156,12 +156,12 @@ const quillDisp: SlideDef = {
           ][step]
         }
       >
-        Quill homepage
+        Fernly homepage
       </Title>
-      <SiteWin url={QWIN.quill}>
+      <SiteWin url={QWIN.fernly}>
         {step === 0 && (
           <>
-            <QuillHero
+            <FernlyHero
               m={{
                 mark: ["logo", "navbtns", "ctas"],
                 notes: { logo: "replaced inline", navbtns: "inline-block", ctas: "inline-block" },
@@ -175,7 +175,7 @@ const quillDisp: SlideDef = {
         )}
         {step === 1 && (
           <>
-            <QuillFeature
+            <FernlyFeature
               m={{ mark: ["head"], notes: { head: "inline-block" }, below: ["head"] }}
             />
             <Note x={760} y={170} color="#7048e8">
@@ -184,7 +184,7 @@ const quillDisp: SlideDef = {
           </>
         )}
         {step === 2 && (
-          <QuillCta m={{ mark: ["ctab"], notes: { ctab: "inline-block" }, below: ["ctab"] }} />
+          <FernlyCta m={{ mark: ["ctab"], notes: { ctab: "inline-block" }, below: ["ctab"] }} />
         )}
       </SiteWin>
     </Slide>
@@ -604,16 +604,16 @@ const autoShort: SlideDef = {
   ),
 };
 
-const quillContainer: SlideDef = {
-  title: "Quill homepage — container",
+const fernlyContainer: SlideDef = {
+  title: "Fernly homepage — container",
   steps: 1,
   render: (_s, n) => (
-    <Slide tone="ink" module="quill-homepage" n={n}>
+    <Slide tone="ink" module="fernly-homepage" n={n}>
       <Title size="md" lead="The whole page content sits inside a centered main container.">
-        Quill homepage
+        Fernly homepage
       </Title>
-      <SiteWin url={QWIN.quill}>
-        <QuillHero m={{}} />
+      <SiteWin url={QWIN.fernly}>
+        <FernlyHero m={{}} />
         <div
           className="absolute"
           style={{
@@ -634,7 +634,7 @@ export const BATCH5_CONTAINER: SlideDef[] = [
   dispGuideA,
   dispGuideB,
   replaced,
-  quillDisp,
+  fernlyDisp,
   resetOpener,
   defaults,
   resetRules,
@@ -646,5 +646,5 @@ export const BATCH5_CONTAINER: SlideDef[] = [
   ctCenter,
   autoDef,
   autoShort,
-  quillContainer,
+  fernlyContainer,
 ];

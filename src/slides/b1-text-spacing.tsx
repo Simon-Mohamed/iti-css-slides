@@ -1,10 +1,9 @@
 import { MoveVertical } from "lucide-react";
 import { Chip, Decl, SectionOpener, Slide, Title, Win } from "./kit";
 import type { SlideDef } from "./kit";
-import { Hero, QuillFeature, QuillHero } from "./mocks";
+import { Hero, FernlyFeature, FernlyHero } from "./mocks";
 
-const LOREM =
-  "Unlock the simplicity of online journaling and say goodbye to the hassle of pen and paper.";
+const LOREM = "Say goodbye to forgotten watering days and hello to healthy, happy plants.";
 
 const sec: SlideDef = {
   title: "Text spacing",
@@ -261,7 +260,7 @@ const letter: SlideDef = {
                 className="font-display text-[84px] font-extrabold leading-none"
                 style={{ letterSpacing: v }}
               >
-                Mindful
+                Happier
               </div>
               <div className="mono mt-4 text-[30px] font-bold text-primary">
                 letter-spacing: {v}px{v === 0 ? " (default)" : ""}
@@ -295,8 +294,8 @@ const letter: SlideDef = {
   ),
 };
 
-const quill: SlideDef = {
-  title: "Quill homepage: spacing",
+const fernly: SlideDef = {
+  title: "Fernly homepage: spacing",
   steps: 5,
   render: (step, n) => {
     const lead = [
@@ -307,34 +306,34 @@ const quill: SlideDef = {
       "letter-spacing: -2px on the heading",
     ][step]!;
     return (
-      <Slide tone="light" module="quill-homepage" n={n}>
+      <Slide tone="light" module="fernly-homepage" n={n}>
         <Title size="sm" lead={lead}>
-          Quill homepage
+          Fernly homepage
         </Title>
         <Win
-          url="quill.app"
+          url="fernly.app"
           className="absolute bottom-0 left-0"
           style={{ width: 1500, height: 572 }}
         >
           {step === 0 && (
-            <QuillHero m={{ mark: ["h1", "p"], notes: { h1: "center", p: "center" } }} />
+            <FernlyHero m={{ mark: ["h1", "p"], notes: { h1: "center", p: "center" } }} />
           )}
           {step === 1 && (
-            <QuillFeature
+            <FernlyFeature
               m={{
                 mark: ["head", "sub", "para"],
                 notes: { head: "center", sub: "left", para: "left" },
               }}
             />
           )}
-          {step === 2 && <QuillHero m={{ mark: ["h1", "p"], notes: { h1: "1.2", p: "1.5" } }} />}
+          {step === 2 && <FernlyHero m={{ mark: ["h1", "p"], notes: { h1: "1.2", p: "1.5" } }} />}
           {step === 3 && (
-            <QuillFeature
+            <FernlyFeature
               m={{ mark: ["head", "sub", "para"], notes: { head: "1.2", sub: "1.2", para: "1.5" } }}
             />
           )}
           {step === 4 && (
-            <QuillFeature m={{ mark: ["head"], notes: { head: "-2px" } }} t={{ headLs: -2 }} />
+            <FernlyFeature m={{ mark: ["head"], notes: { head: "-2px" } }} t={{ headLs: -2 }} />
           )}
         </Win>
       </Slide>
@@ -342,4 +341,4 @@ const quill: SlideDef = {
   },
 };
 
-export const BATCH1_TEXT_SPACING: SlideDef[] = [sec, align, alignGuide, lineHeight, letter, quill];
+export const BATCH1_TEXT_SPACING: SlideDef[] = [sec, align, alignGuide, lineHeight, letter, fernly];

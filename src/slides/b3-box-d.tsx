@@ -3,14 +3,14 @@ import { Chip, Decl, Panel, Slide, Title, Win } from "./kit";
 import type { SlideDef } from "./kit";
 import { CodeX, SectionOpener2 } from "./kit2";
 import { BOX, BoxDiagram, ScaleBars } from "./kit3";
-import { QuillCta, QuillFeature, QuillHero } from "./mocks";
+import { FernlyCta, FernlyFeature, FernlyHero } from "./mocks";
 
 const MOD = "css-box-model";
 const bare = { border: "none", background: "transparent" } as const;
 
 function QWin({ children }: { children: React.ReactNode }) {
   return (
-    <Win url="quill.app" className="absolute bottom-0 left-0" style={{ width: 1500, height: 572 }}>
+    <Win url="fernly.app" className="absolute bottom-0 left-0" style={{ width: 1500, height: 572 }}>
       <div className="relative" style={{ width: 1500, height: 520 }}>
         {children}
       </div>
@@ -292,19 +292,19 @@ const bsUniversal: SlideDef = {
   ),
 };
 
-const quillBs: SlideDef = {
-  title: "Quill homepage — box-sizing",
+const fernlyBs: SlideDef = {
+  title: "Fernly homepage — box-sizing",
   steps: 1,
   render: (_s, n) => (
-    <Slide tone="light" module="quill-homepage" n={n}>
+    <Slide tone="light" module="fernly-homepage" n={n}>
       <Title
         size="md"
         lead="With border-box, the card keeps the width we set even with padding and border."
       >
-        Quill homepage
+        Fernly homepage
       </Title>
       <QWin>
-        <QuillCta m={{ mark: ["ctab"], notes: { ctab: "box-sizing" }, below: ["ctab"] }} />
+        <FernlyCta m={{ mark: ["ctab"], notes: { ctab: "box-sizing" }, below: ["ctab"] }} />
       </QWin>
     </Slide>
   ),
@@ -569,11 +569,11 @@ const mgGuide: SlideDef = {
   ),
 };
 
-const quillMargin: SlideDef = {
-  title: "Quill homepage — margin",
+const fernlyMargin: SlideDef = {
+  title: "Fernly homepage — margin",
   steps: 3,
   render: (step, n) => (
-    <Slide tone="ink" module="quill-homepage" n={n}>
+    <Slide tone="ink" module="fernly-homepage" n={n}>
       <Title
         size="md"
         lead={
@@ -584,11 +584,11 @@ const quillMargin: SlideDef = {
           ][step]
         }
       >
-        Quill homepage
+        Fernly homepage
       </Title>
       <QWin>
         {step === 0 && (
-          <QuillHero
+          <FernlyHero
             m={{
               mark: ["nav", "h1", "ctas"],
               notes: { h1: "margin", ctas: "margin" },
@@ -597,12 +597,12 @@ const quillMargin: SlideDef = {
           />
         )}
         {step === 1 && (
-          <QuillFeature
+          <FernlyFeature
             m={{ mark: ["head", "sub"], notes: { sub: "margin" }, below: ["head", "sub"] }}
           />
         )}
         {step === 2 && (
-          <QuillCta
+          <FernlyCta
             m={{ mark: ["ctab", "foot"], notes: { foot: "margin" }, below: ["ctab", "foot"] }}
           />
         )}
@@ -642,12 +642,12 @@ export const BATCH3_BOX_D: SlideDef[] = [
   bsCompare,
   bsCalc,
   bsUniversal,
-  quillBs,
+  fernlyBs,
   mgOpener,
   mgWhat,
   mgLong,
   mgShort,
   mgGuide,
-  quillMargin,
+  fernlyMargin,
   spacing,
 ];

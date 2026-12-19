@@ -12,7 +12,7 @@ import {
   Win,
 } from "./kit";
 import type { SlideDef } from "./kit";
-import { Hero, QuillCta, QuillFeature, QuillHero } from "./mocks";
+import { Hero, FernlyCta, FernlyFeature, FernlyHero } from "./mocks";
 
 const opener: SlideDef = {
   title: "CSS Text",
@@ -422,7 +422,7 @@ const fstyle: SlideDef = {
             {["normal", "italic", "oblique", "oblique 10deg"].map((v) => (
               <div key={v} className={`card !p-7 ${v === "normal" ? "is-on" : ""}`}>
                 <div className="text-[56px]" style={{ fontStyle: v as "italic" }}>
-                  Aa Quill
+                  Aa Fernly
                 </div>
                 <div className="mono mt-3 text-[24px] font-bold text-primary">{v}</div>
                 {v === "normal" && <div className="mono text-[20px] opacity-70">default</div>}
@@ -487,7 +487,7 @@ const transform: SlideDef = {
                   className="text-[40px] font-semibold leading-tight"
                   style={{ textTransform: v as "none" }}
                 >
-                  welcome to quill
+                  welcome to fernly
                 </div>
                 <div className="mono mt-3 text-[24px] font-bold text-primary">{v}</div>
                 {v === "none" && <div className="mono text-[20px] opacity-70">default</div>}
@@ -620,21 +620,21 @@ const listStyle: SlideDef = {
   ),
 };
 
-const quillWeights: SlideDef = {
-  title: "Quill homepage: font-weight",
+const fernlyWeights: SlideDef = {
+  title: "Fernly homepage: font-weight",
   steps: 3,
   render: (step, n) => (
-    <Slide tone="light" module="quill-homepage" n={n}>
+    <Slide tone="light" module="fernly-homepage" n={n}>
       <Title size="sm" lead="Headings 700, everything else 400.">
-        Quill homepage
+        Fernly homepage
       </Title>
       <Win
-        url="quill.app"
+        url="fernly.app"
         className="absolute bottom-0 left-0"
         style={{ width: 1500, height: 572 }}
       >
         {step === 0 && (
-          <QuillHero
+          <FernlyHero
             m={{
               mark: ["h1", "p", "navbtns", "ctas"],
               notes: { h1: "700", p: "400", navbtns: "400", ctas: "400" },
@@ -643,12 +643,12 @@ const quillWeights: SlideDef = {
           />
         )}
         {step === 1 && (
-          <QuillFeature
+          <FernlyFeature
             m={{ mark: ["head", "sub", "para"], notes: { head: "700", sub: "700", para: "400" } }}
           />
         )}
         {step === 2 && (
-          <QuillCta
+          <FernlyCta
             m={{ mark: ["ctah", "ctab", "foot"], notes: { ctah: "700", ctab: "400", foot: "400" } }}
           />
         )}
@@ -668,7 +668,7 @@ export const BATCH1_TEXT_STYLE: SlideDef[] = [
   fstyle,
   transform,
   listStyle,
-  quillWeights,
+  fernlyWeights,
 ];
 void Code;
 void Panel;

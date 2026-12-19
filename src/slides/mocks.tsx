@@ -61,8 +61,8 @@ export type HeroTweak = {
   font?: string;
 };
 
-/** Quill landing hero: nav + headline + sub + two buttons. 1500 × 520. */
-export function QuillHero({ m = {}, t = {} }: { m?: Marks; t?: HeroTweak }) {
+/** Fernly landing hero: nav + headline + sub + two buttons. 1500 × 520. */
+export function FernlyHero({ m = {}, t = {} }: { m?: Marks; t?: HeroTweak }) {
   const inTag = m.tags && m.tags !== "none";
   return (
     <div
@@ -92,7 +92,7 @@ export function QuillHero({ m = {}, t = {} }: { m?: Marks; t?: HeroTweak }) {
             padding: "4px 8px",
           }}
         >
-          <Feather /> Quill
+          <Feather /> Fernly
         </span>
         <span
           {...mk(m, "navbtns")}
@@ -139,11 +139,11 @@ export function QuillHero({ m = {}, t = {} }: { m?: Marks; t?: HeroTweak }) {
           }}
         >
           <span {...mk(m, "span", { t: "span", k: "i" })} className="mk-mark">
-            Mindful living
+            Happier plants
           </span>{" "}
           for the
           <br />
-          digital world <Phone size={1.1} />
+          busy home <Phone size={1.1} />
         </h1>
         <p
           {...mk(m, "p", { t: "p", k: "b" })}
@@ -156,7 +156,7 @@ export function QuillHero({ m = {}, t = {} }: { m?: Marks; t?: HeroTweak }) {
             lineHeight: t.plh ?? 1.5,
           }}
         >
-          The ultimate bullet journal app to document, reflect, and embrace your personal journey
+          The ultimate plant care app to track, water, and grow your indoor garden
         </p>
         <span {...mk(m, "ctas")} style={{ display: "inline-flex", gap: 22, padding: 4 }}>
           <a
@@ -193,8 +193,8 @@ export type FeatTweak = {
   pW?: number;
 };
 
-/** Quill feature block: centred headline, then text + illustration. 1500 × 520. */
-export function QuillFeature({ m = {}, t = {} }: { m?: Marks; t?: FeatTweak }) {
+/** Fernly feature block: centred headline, then text + illustration. 1500 × 520. */
+export function FernlyFeature({ m = {}, t = {} }: { m?: Marks; t?: FeatTweak }) {
   return (
     <div className="qm" style={{ width: 1500, height: 520, padding: "62px 0 0" }}>
       <h2
@@ -214,7 +214,7 @@ export function QuillFeature({ m = {}, t = {} }: { m?: Marks; t?: FeatTweak }) {
         <span className="mk-mark" style={{ background: "#ff9a2e" }}>
           simple and easy
         </span>{" "}
-        to use journal app
+        to use plant care app
       </h2>
       <div
         style={{
@@ -237,7 +237,7 @@ export function QuillFeature({ m = {}, t = {} }: { m?: Marks; t?: FeatTweak }) {
               padding: "6px 0",
             }}
           >
-            Write all your journals in a few clicks
+            Care for all your plants in a few taps
           </h3>
           <p
             {...mk(m, "para")}
@@ -250,8 +250,8 @@ export function QuillFeature({ m = {}, t = {} }: { m?: Marks; t?: FeatTweak }) {
               padding: "4px 0",
             }}
           >
-            Unlock the simplicity of online journaling - say goodbye to the hassle of pen and paper
-            and hello to effortless journaling with just a few clicks.
+            Say goodbye to forgotten watering days and hello to healthy, happy plants with just a
+            few taps every week.
           </p>
         </div>
         <div
@@ -271,8 +271,8 @@ export function QuillFeature({ m = {}, t = {} }: { m?: Marks; t?: FeatTweak }) {
   );
 }
 
-/** Quill call-to-action band and footer. 1500 × 520. */
-export function QuillCta({ m = {} }: { m?: Marks }) {
+/** Fernly call-to-action band and footer. 1500 × 520. */
+export function FernlyCta({ m = {} }: { m?: Marks }) {
   return (
     <div className="qm" style={{ width: 1500, height: 520, paddingTop: 56 }}>
       <div
@@ -319,7 +319,7 @@ export function QuillCta({ m = {} }: { m?: Marks }) {
             color: "#4f93e6",
           }}
         >
-          <Feather size={24} /> Quill
+          <Feather size={24} /> Fernly
         </div>
         <div
           {...mk(m, "foot")}
@@ -344,14 +344,14 @@ export function QuillCta({ m = {} }: { m?: Marks }) {
             padding: "2px 8px",
           }}
         >
-          Made with ♥ in London
+          Made with ♥ in Cairo
         </div>
       </div>
     </div>
   );
 }
 
-/* ---------------- Dan's list ---------------- */
+/* ---------------- Maya's hikes list ---------------- */
 export type DanStage = "plain" | "bi" | "grouped" | "content" | "box" | "layout";
 
 export function DanArt({
@@ -397,7 +397,7 @@ export function DanArt({
         fontSize="26"
         fill="#5a3a82"
       >
-        Nine Hundred
+        Cedar Ridge
       </text>
       <text
         x="26"
@@ -407,21 +407,21 @@ export function DanArt({
         fontSize="22"
         fill="#5a3a82"
       >
-        Dollarydoos
+        Summit Trail
       </text>
     </svg>
   );
 }
 
 const DAN_LIST = [
-  "Boaty McBoat Face",
-  "Hamish and Andy",
-  "Michael McIntyre",
-  "Corey Worthington",
-  "Dollarydoos",
+  "Cedar Ridge Loop",
+  "Blue Lake Trail",
+  "Foxglove Meadow",
+  "Granite Point",
+  "Summit Trail",
 ];
 
-/** Dan's Top 5 page, authored in stages that mirror how CSS layers onto the same HTML. 1000 × 520. */
+/** Maya's Top 5 page, authored in stages that mirror how CSS layers onto the same HTML. 1000 × 520. */
 export function DanPage({
   stage,
   tags,
@@ -464,7 +464,7 @@ export function DanPage({
           padding: "10px 14px",
         }}
       >
-        Dan’s Top 5 Best Things on the Internet
+        Maya’s Top 5 Weekend Hikes
       </h1>
       <p
         {...mk(m, "p", { t: "p", k: "b" })}
@@ -481,9 +481,9 @@ export function DanPage({
           {...mk(m, "span", { t: "span", k: "i" })}
           style={{ color: styled ? "#9b6cf0" : undefined, fontWeight: styled ? 700 : 400 }}
         >
-          funniest things
+          most scenic trails
         </span>{" "}
-        I’ve seen on the internet
+        I’ve walked this year
       </p>
     </>
   );

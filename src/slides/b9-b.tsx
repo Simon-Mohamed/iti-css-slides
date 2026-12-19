@@ -390,18 +390,18 @@ const colRowGuide: SlideDef = {
   },
 };
 
-/* ---------- 31. Quill homepage (rows/columns) ---------- */
+/* ---------- 31. Fernly homepage (rows/columns) ---------- */
 const QROWS = [
   [
-    "Write all your journals in a few clicks",
-    "Capture the simplicity of daily journaling and say goodbye to long forms.",
+    "Care for all your plants in a few taps",
+    "Capture the simplicity of daily plant care and say goodbye to guesswork.",
   ],
   [
     "Beautifully displayed and neatly organised",
     "Your entries are sorted by day, mood and topic automatically.",
   ],
   [
-    "Create and reflect from anywhere in the world",
+    "Water and track from anywhere in the world",
     "Write on the train, at home or abroad and keep every memory.",
   ],
 ];
@@ -424,7 +424,7 @@ function Phone({ c }: { c: string }) {
     </div>
   );
 }
-function QuillGrid({ gap = 0, gaps = false }: { gap?: number; gaps?: boolean }) {
+function FernlyGrid({ gap = 0, gaps = false }: { gap?: number; gaps?: boolean }) {
   const items: ReactNode[] = [];
   QROWS.forEach(([t, d], r) => {
     const text = (
@@ -457,11 +457,11 @@ function QuillGrid({ gap = 0, gaps = false }: { gap?: number; gaps?: boolean }) 
     />
   );
 }
-const quillRows: SlideDef = {
-  title: "Quill homepage (grid)",
+const fernlyRows: SlideDef = {
+  title: "Fernly homepage (grid)",
   steps: 1,
   render: (_s, n) => (
-    <S n={n} z={1} module={GRID} title="Quill homepage" lead="">
+    <S n={n} z={1} module={GRID} title="Fernly homepage" lead="">
       <div className="relative" style={{ height: 620, paddingLeft: 420, paddingTop: 90 }}>
         <Lab x={20} y={-50} c={FX.green} size={22} w={340}>
           2 columns with 6 grid items automatically creates 3 × 2 grid
@@ -472,7 +472,7 @@ const quillRows: SlideDef = {
         <Lab x={20} y={230} c={FX.red} size={22} w={340}>
           height of grid container set by height of images
         </Lab>
-        <QuillGrid />
+        <FernlyGrid />
       </div>
     </S>
   ),
@@ -664,12 +664,12 @@ const gapGuide2: SlideDef = {
   ),
 };
 
-/* ---------- 38. Quill homepage (gap) ---------- */
-const quillGap: SlideDef = {
-  title: "Quill homepage (gap)",
+/* ---------- 38. Fernly homepage (gap) ---------- */
+const fernlyGap: SlideDef = {
+  title: "Fernly homepage (gap)",
   steps: 1,
   render: (_s, n) => (
-    <S n={n} z={1} module={GRID} title="Quill homepage" lead="">
+    <S n={n} z={1} module={GRID} title="Fernly homepage" lead="">
       <div className="relative" style={{ height: 620, paddingLeft: 480, paddingTop: 60 }}>
         <Lab x={760} y={0} c={FX.orange} size={22}>
           ↓ column gap
@@ -677,7 +677,7 @@ const quillGap: SlideDef = {
         <Lab x={150} y={250} c={FX.red} size={22} w={200}>
           row gap ↘
         </Lab>
-        <QuillGrid gap={36} gaps />
+        <FernlyGrid gap={36} gaps />
       </div>
     </S>
   ),
@@ -693,12 +693,12 @@ export const BATCH9_B: SlideDef[] = [
   frRowsAuto,
   repeatFn,
   colRowGuide,
-  quillRows,
+  fernlyRows,
   gapOpener,
   defaultSpacing,
   gapProp(false),
   gapProp(true),
   gapGuide1,
   gapGuide2,
-  quillGap,
+  fernlyGap,
 ];

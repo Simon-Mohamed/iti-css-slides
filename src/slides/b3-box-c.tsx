@@ -3,14 +3,14 @@ import { Chip, Decl, Panel, Slide, Title } from "./kit";
 import type { SlideDef } from "./kit";
 import { CodeX, SectionOpener2 } from "./kit2";
 import { BOX, BoxDiagram, RadiusDemo } from "./kit3";
-import { QuillCta, QuillFeature, QuillHero } from "./mocks";
+import { FernlyCta, FernlyFeature, FernlyHero } from "./mocks";
 import { Win } from "./kit";
 
 const MOD = "css-box-model";
 
 function QWin({ children }: { children: React.ReactNode }) {
   return (
-    <Win url="quill.app" className="absolute bottom-0 left-0" style={{ width: 1500, height: 572 }}>
+    <Win url="fernly.app" className="absolute bottom-0 left-0" style={{ width: 1500, height: 572 }}>
       <div className="relative" style={{ width: 1500, height: 520 }}>
         {children}
       </div>
@@ -312,16 +312,16 @@ const borGuide: SlideDef = {
   ),
 };
 
-const quillBorder: SlideDef = {
-  title: "Quill homepage — border",
+const fernlyBorder: SlideDef = {
+  title: "Fernly homepage — border",
   steps: 1,
   render: (_s, n) => (
-    <Slide tone="ink" module="quill-homepage" n={n}>
+    <Slide tone="ink" module="fernly-homepage" n={n}>
       <Title size="md" lead="The secondary buttons use a border instead of a filled background.">
-        Quill homepage
+        Fernly homepage
       </Title>
       <QWin>
-        <QuillHero
+        <FernlyHero
           m={{
             mark: ["login", "more"],
             notes: { login: "border", more: "border" },
@@ -533,11 +533,11 @@ const radGuide: SlideDef = {
   },
 };
 
-const quillRadius: SlideDef = {
-  title: "Quill homepage — border radius",
+const fernlyRadius: SlideDef = {
+  title: "Fernly homepage — border radius",
   steps: 3,
   render: (step, n) => (
-    <Slide tone="light" module="quill-homepage" n={n}>
+    <Slide tone="light" module="fernly-homepage" n={n}>
       <Title
         size="md"
         lead={
@@ -548,11 +548,11 @@ const quillRadius: SlideDef = {
           ][step]
         }
       >
-        Quill homepage
+        Fernly homepage
       </Title>
       <QWin>
         {step === 0 && (
-          <QuillHero
+          <FernlyHero
             m={{
               mark: ["login", "register", "start", "more"],
               notes: { register: "border-radius", start: "border-radius" },
@@ -561,10 +561,12 @@ const quillRadius: SlideDef = {
           />
         )}
         {step === 1 && (
-          <QuillFeature m={{ mark: ["head"], notes: { head: "border-radius" }, below: ["head"] }} />
+          <FernlyFeature
+            m={{ mark: ["head"], notes: { head: "border-radius" }, below: ["head"] }}
+          />
         )}
         {step === 2 && (
-          <QuillCta m={{ mark: ["ctab"], notes: { ctab: "border-radius" }, below: ["ctab"] }} />
+          <FernlyCta m={{ mark: ["ctab"], notes: { ctab: "border-radius" }, below: ["ctab"] }} />
         )}
       </QWin>
     </Slide>
@@ -578,12 +580,12 @@ export const BATCH3_BOX_C: SlideDef[] = [
   borShort,
   borSides,
   borGuide,
-  quillBorder,
+  fernlyBorder,
   radOpener,
   radProp,
   radHow,
   radPills,
   radCircle,
   radGuide,
-  quillRadius,
+  fernlyRadius,
 ];

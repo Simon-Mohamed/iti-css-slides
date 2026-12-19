@@ -116,7 +116,7 @@ const anatomy: SlideDef = {
           <span className="mono text-[26px] font-bold opacity-70">
             {step === 0 ? "before: the browser's default h1" : "after: the rule is applied"}
           </span>
-          <Preview url="banjo-skateboard.html">
+          <Preview url="harvest-bakery.html">
             <h1
               style={{
                 fontWeight: 700,
@@ -126,7 +126,7 @@ const anatomy: SlideDef = {
                 margin: 0,
               }}
             >
-              Banjo Skateboard
+              Harvest Bakery
             </h1>
             <p style={{ fontSize: 22, marginTop: 14, color: "#444" }}>
               The paragraph is not an h1, so the rule does not touch it.
@@ -383,7 +383,7 @@ const cascade1: SlideDef = {
             </span>
           )}
         </div>
-        <Preview url="banjo-skateboard.html">
+        <Preview url="harvest-bakery.html">
           <h1
             style={{
               margin: 0,
@@ -392,7 +392,7 @@ const cascade1: SlideDef = {
               transition: "color .7s",
             }}
           >
-            Banjo Skateboard
+            Harvest Bakery
           </h1>
           <div className="mt-5 mono text-[24px] font-bold" style={{ color: "#666" }}>
             h1 color → {step === 0 ? "blue" : "green"}
@@ -477,7 +477,7 @@ const cascade2: SlideDef = {
                   transition: "font-size .7s cubic-bezier(.2,.8,.2,1)",
                 }}
               >
-                Banjo Skateboard
+                Harvest Bakery
               </h1>
             </Preview>
             {step >= 1 && (

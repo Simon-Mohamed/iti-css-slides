@@ -479,10 +479,10 @@ const jcLogos = def("justify-content guidance — logos", (n) => (
   </S>
 ));
 
-const qNavSB = def("Quill homepage — space-between", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qNavSB = def("Fernly homepage — space-between", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QNav box items />
         <QHero mt={90} />
       </Browser>
@@ -503,10 +503,10 @@ const qNavSB = def("Quill homepage — space-between", (n) => (
   </S>
 ));
 
-const qFooterNo = def("Quill homepage — footer", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qFooterNo = def("Fernly homepage — footer", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QBottom footer footerRows mt={30} footerGap={2} />
       </Browser>
       <Lab x={330} y={410} c={FX.purple} size={22}>
@@ -789,10 +789,10 @@ const aCenter = def("align-items guidance — center", (n) => (
   </S>
 ));
 
-const qNavCenter = def("Quill homepage — nav center", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qNavCenter = def("Fernly homepage — nav center", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QNav box items />
         <QHero mt={90} />
       </Browser>
@@ -811,10 +811,10 @@ const qNavCenter = def("Quill homepage — nav center", (n) => (
   </S>
 ));
 
-const qFooterCenter = def("Quill homepage — footer center", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qFooterCenter = def("Fernly homepage — footer center", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QBottom footer footerRows mt={30} footerGap={2} />
       </Browser>
       <Lab x={330} y={400} c={FX.purple} size={22}>

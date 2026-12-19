@@ -355,25 +355,25 @@ const sumB: SlideDef = {
 };
 
 /* ------------------------------ QUILL ------------------------------ */
-const quillRem: SlideDef = {
-  title: "Quill homepage — rems",
+const fernlyRem: SlideDef = {
+  title: "Fernly homepage — rems",
   steps: 1,
   render: (_s, n) => (
-    <Slide tone="ink" module="quill-homepage" n={n}>
-      <Title size="md" lead="Convert the Quill homepage to relative units.">
-        Quill homepage
+    <Slide tone="ink" module="fernly-homepage" n={n}>
+      <Title size="md" lead="Convert the Fernly homepage to relative units.">
+        Fernly homepage
       </Title>
       <div className="relative mt-6" style={{ width: 1500, height: 572 }}>
-        <Win url="quill.app" style={{ width: 1500, height: 572 }}>
+        <Win url="fernly.app" style={{ width: 1500, height: 572 }}>
           <div className="relative" style={{ width: 1500, height: 520 }}>
             <SiteMock
-              brand="Quill"
+              brand="Fernly"
               accent="#4c6ef5"
               nav={[]}
               cta="Register"
               center
-              head={<span style={{ fontSize: 64 }}>Mindful living for the digital world</span>}
-              sub="The ultimate bullet journal app to document, reflect, and embrace your personal journey"
+              head={<span style={{ fontSize: 64 }}>Happier plants for the busy home</span>}
+              sub="The ultimate plant care app to track, water, and grow your indoor garden"
               buttons={["Get Started", "Learn More"]}
               art="none"
             />
@@ -747,7 +747,7 @@ export const BATCH6_REMS_VW_VARS: SlideDef[] = [
   emWhat,
   emGuide,
   sumA,
-  quillRem,
+  fernlyRem,
   vOpener,
   vDiagram,
   vhGuide,

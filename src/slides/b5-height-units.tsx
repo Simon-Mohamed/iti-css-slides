@@ -1051,35 +1051,35 @@ const pSummary: SlideDef = {
 };
 
 const NarrowWin = ({ children }: { children: React.ReactNode }) => (
-  <Win url="quill.app" style={{ width: 640, height: 500 }}>
+  <Win url="fernly.app" style={{ width: 640, height: 500 }}>
     <div className="relative overflow-hidden" style={{ width: 640, height: 450 }}>
       {children}
     </div>
   </Win>
 );
 
-const quillSmall: SlideDef = {
-  title: "Quill homepage — main container on smaller screens",
+const fernlySmall: SlideDef = {
+  title: "Fernly homepage — main container on smaller screens",
   steps: 1,
   render: (_s, n) => (
-    <Slide tone="ink" module="quill-homepage" n={n}>
+    <Slide tone="ink" module="fernly-homepage" n={n}>
       <Title size="md" lead="On smaller screens the main container is a percentage of the body.">
-        Quill homepage
+        Fernly homepage
       </Title>
       <div className="mt-6 flex items-start gap-12">
         <NarrowWin>
           <SiteMock
             w={640}
             col={520}
-            brand="Quill"
+            brand="Fernly"
             accent="#4c6ef5"
             nav={[]}
             cta="Register"
             center
             container
             body
-            head={<span style={{ fontSize: 38 }}>Mindful living for the digital world</span>}
-            sub="The ultimate bullet journal app."
+            head={<span style={{ fontSize: 38 }}>Happier plants for the busy home</span>}
+            sub="The ultimate plant care app."
             buttons={["Get Started", "Learn More"]}
           />
         </NarrowWin>
@@ -1092,25 +1092,25 @@ const quillSmall: SlideDef = {
   ),
 };
 
-const quillSmallImg: SlideDef = {
-  title: "Quill homepage — image on smaller screens",
+const fernlySmallImg: SlideDef = {
+  title: "Fernly homepage — image on smaller screens",
   steps: 1,
   render: (_s, n) => (
-    <Slide tone="light" module="quill-homepage" n={n}>
+    <Slide tone="light" module="fernly-homepage" n={n}>
       <Title
         size="md"
         lead="The image is reduced to a percentage so it stays inside the container."
       >
-        Quill homepage
+        Fernly homepage
       </Title>
       <div className="mt-6 flex items-start gap-12">
         <NarrowWin>
           <div className="absolute inset-0 bg-white p-8 text-[#212529]">
             <div className="text-[38px] font-black leading-tight">
-              Write all your journals in a few clicks
+              Care for all your plants in a few taps
             </div>
             <div className="mt-3 text-[20px] opacity-75">
-              Unlock the simplicity of online journaling.
+              Say goodbye to forgotten watering days.
             </div>
             <div
               className="mt-5 w-full"
@@ -1177,7 +1177,7 @@ export const BATCH5_HEIGHT_UNITS: SlideDef[] = [
   pRound,
   pCases,
   pSummary,
-  quillSmall,
-  quillSmallImg,
+  fernlySmall,
+  fernlySmallImg,
   remsOpener,
 ];

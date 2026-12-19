@@ -2,8 +2,8 @@ import { BookMarked, MoveVertical, Paintbrush, Palette, Ruler, CaseSensitive } f
 import { Chip, Code, Decl, Panel, SectionOpener, Slide, Title, Win } from "./kit";
 import type { SlideDef } from "./kit";
 import { Mixer, PlaceCol, Swatch } from "./kit2";
-import { QuillCta, QuillFeature, QuillHero } from "./mocks";
-import { Ledgerly, QuillJournals } from "./mocks2";
+import { FernlyCta, FernlyFeature, FernlyHero } from "./mocks";
+import { Ledgerly, FernlyPlants } from "./mocks2";
 
 /* ---------- RGB channels ---------- */
 const CH: [number, number, number][] = [
@@ -309,7 +309,7 @@ const colorProp: SlideDef = {
           <Decl prop="color" value="#9874F9" size={110} />
           <div className="card w-[1100px] !p-14 text-center">
             <span className="font-display text-[84px] font-black" style={{ color: "#9874F9" }}>
-              Mindful living
+              Happier plants
             </span>
           </div>
         </div>
@@ -513,7 +513,7 @@ const inPage: SlideDef = {
   },
 };
 
-/* ---------- Quill palette board ---------- */
+/* ---------- Fernly palette board ---------- */
 const QP = [
   ["Primary", ["Arctic", "#d0ebff"], ["Sky Blue", "#339af0"], ["Deep Sea", "#1c7ed6"]],
   [
@@ -526,16 +526,16 @@ const QP = [
   ["Grey", ["Pebble", "#f1f3f5"], ["Slate", "#495057"], ["Graphite", "#212529"]],
 ] as const;
 const ROWS = ["tint", "color palette", "shade"];
-const quillBoard: SlideDef = {
-  title: "Quill colors",
+const fernlyBoard: SlideDef = {
+  title: "Fernly colors",
   steps: 1,
   render: (_s, n) => (
-    <Slide tone="ink" module="quill-colors" n={n}>
+    <Slide tone="ink" module="fernly-colors" n={n}>
       <Title
         size="md"
-        lead="The full Quill palette: four colors, each with a tint, a base and a shade."
+        lead="The full Fernly palette: four colors, each with a tint, a base and a shade."
       >
-        Quill colors
+        Fernly colors
       </Title>
       <div className="mt-8 grid grid-cols-[150px_repeat(4,1fr)] gap-x-6 gap-y-5 rounded-[44px_16px_44px_16px] bg-white p-9 text-ink">
         <span />
@@ -576,22 +576,22 @@ const quillBoard: SlideDef = {
   ),
 };
 
-/* ---------- Quill pages ---------- */
-const quillHome: SlideDef = {
-  title: "Quill homepage colors",
+/* ---------- Fernly pages ---------- */
+const fernlyHome: SlideDef = {
+  title: "Fernly homepage colors",
   steps: 3,
   render: (step, n) => (
-    <Slide tone="light" module="quill-homepage" n={n}>
-      <Title size="sm" lead="Each part of the Quill homepage takes a color role from the palette.">
-        Quill homepage
+    <Slide tone="light" module="fernly-homepage" n={n}>
+      <Title size="sm" lead="Each part of the Fernly homepage takes a color role from the palette.">
+        Fernly homepage
       </Title>
       <Win
-        url="quill.app"
+        url="fernly.app"
         className="absolute bottom-0 left-0"
         style={{ width: 1500, height: 572 }}
       >
         {step === 0 && (
-          <QuillHero
+          <FernlyHero
             m={{
               mark: ["logo", "register", "span", "h1", "p", "start"],
               notes: {
@@ -606,7 +606,7 @@ const quillHome: SlideDef = {
           />
         )}
         {step === 1 && (
-          <QuillFeature
+          <FernlyFeature
             m={{
               mark: ["head", "sub"],
               notes: { head: "tertiary + grey shade", sub: "grey shade" },
@@ -615,7 +615,7 @@ const quillHome: SlideDef = {
           />
         )}
         {step === 2 && (
-          <QuillCta
+          <FernlyCta
             m={{
               mark: ["ctah", "ctab", "made"],
               notes: { ctah: "primary", ctab: "secondary", made: "grey" },
@@ -627,20 +627,20 @@ const quillHome: SlideDef = {
   ),
 };
 
-const quillJournals: SlideDef = {
-  title: "Quill journals page",
+const fernlyPlants: SlideDef = {
+  title: "Fernly plants page",
   steps: 1,
   render: (_s, n) => (
-    <Slide tone="light" module="quill-journals" n={n}>
+    <Slide tone="light" module="fernly-plants" n={n}>
       <Title size="sm" lead="Tints give cards and icons their soft backgrounds.">
-        Quill journals page
+        Fernly plants page
       </Title>
       <Win
-        url="quill.app/journals"
+        url="fernly.app/plants"
         className="absolute bottom-0 left-0"
         style={{ width: 1500, height: 612 }}
       >
-        <QuillJournals
+        <FernlyPlants
           m={{
             mark: ["title", "card", "icon"],
             notes: { title: "grey shade", card: "grey tint", icon: "blue tint" },
@@ -687,7 +687,7 @@ const textMap: SlideDef = {
     <Slide tone="light" module="css-text" n={n}>
       <Title
         size="md"
-        lead="The text properties we have used in Quill, grouped by what they control."
+        lead="The text properties we have used in Fernly, grouped by what they control."
       >
         Text properties
       </Title>
@@ -779,9 +779,9 @@ function Specimen({ step }: { step: number }) {
   if (step === 0)
     return (
       <div className="flex flex-col gap-8" style={pop}>
-        <div style={{ fontSize: 62, fontWeight: 700, lineHeight: 1.1 }}>Mindful living</div>
+        <div style={{ fontSize: 62, fontWeight: 700, lineHeight: 1.1 }}>Happier plants</div>
         <div style={{ fontSize: 30, fontWeight: 400, lineHeight: 1.4 }}>
-          The ultimate bullet journal app to document, reflect and embrace your personal journey.
+          The ultimate plant care app to track, water and grow your indoor garden.
         </div>
       </div>
     );
@@ -801,8 +801,8 @@ function Specimen({ step }: { step: number }) {
               }}
             >
               {lh === 1.2
-                ? "Mindful living for the digital world"
-                : "Unlock the simplicity of online journaling and say goodbye to the hassle of pen and paper."}
+                ? "Happier plants for the busy home"
+                : "Say goodbye to forgotten watering days and hello to healthy, happy plants."}
             </div>
           </div>
         ))}
@@ -812,7 +812,7 @@ function Specimen({ step }: { step: number }) {
     return (
       <div className="flex flex-col gap-8" style={pop}>
         <div style={{ fontSize: 56, fontWeight: 700, lineHeight: 1.2, letterSpacing: "0px" }}>
-          Write all your journals in a few clicks
+          Care for all your plants in a few taps
         </div>
         <div
           style={{
@@ -823,7 +823,7 @@ function Specimen({ step }: { step: number }) {
             color: "var(--primary)",
           }}
         >
-          Write all your journals in a few clicks
+          Care for all your plants in a few taps
         </div>
         <div className="mono flex gap-14 text-[26px] font-bold">
           <span>letter-spacing: 0</span>
@@ -850,7 +850,7 @@ function Specimen({ step }: { step: number }) {
           <span
             style={{ fontSize: parseInt(px), fontWeight: 700, lineHeight: 1.1, color: "#7048e8" }}
           >
-            Welcome to Quill
+            Welcome to Fernly
           </span>
         </div>
       ))}
@@ -858,12 +858,12 @@ function Specimen({ step }: { step: number }) {
   );
 }
 const styleGuide: SlideDef = {
-  title: "Quill style guide",
+  title: "Fernly style guide",
   steps: SPECS.length,
   render: (step, n) => (
-    <Slide tone="light" module="quill-style-guide" n={n}>
+    <Slide tone="light" module="fernly-style-guide" n={n}>
       <Title size="sm" lead={SPEC_NOTES[step]}>
-        Quill style guide
+        Fernly style guide
       </Title>
       <div className="mt-6 grid grid-cols-[600px_1fr] gap-10">
         <Panel title="style-guide.md" className="dk">
@@ -916,9 +916,9 @@ export const BATCH2_COLOR: SlideDef[] = [
   colorProp,
   palette,
   inPage,
-  quillBoard,
-  quillHome,
-  quillJournals,
+  fernlyBoard,
+  fernlyHome,
+  fernlyPlants,
   guideSec,
   textMap,
   styleGuide,

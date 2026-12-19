@@ -4,7 +4,7 @@ import type { SlideDef } from "./kit";
 import { SectionOpener2 } from "./kit2";
 import { BOX, BoxDiagram, Poster } from "./kit3";
 import type { Layer } from "./kit3";
-import { QuillCta, QuillFeature, QuillHero } from "./mocks";
+import { FernlyCta, FernlyFeature, FernlyHero } from "./mocks";
 import { Ledgerly } from "./mocks2";
 
 const MOD = "css-box-model";
@@ -497,12 +497,12 @@ const colorVsBg: SlideDef = {
   ),
 };
 
-/* Quill homepage */
-const quillBg: SlideDef = {
-  title: "Quill homepage — background color",
+/* Fernly homepage */
+const fernlyBg: SlideDef = {
+  title: "Fernly homepage — background color",
   steps: 3,
   render: (step, n) => (
-    <Slide tone="light" module="quill-homepage" n={n}>
+    <Slide tone="light" module="fernly-homepage" n={n}>
       <Title
         size="md"
         lead={
@@ -513,15 +513,15 @@ const quillBg: SlideDef = {
           ][step]
         }
       >
-        Quill homepage
+        Fernly homepage
       </Title>
       <Win
-        url="quill.app"
+        url="fernly.app"
         className="absolute bottom-0 left-0"
         style={{ width: 1500, height: 572 }}
       >
         {step === 0 && (
-          <QuillHero
+          <FernlyHero
             m={{
               mark: ["span", "login", "register", "start", "more"],
               notes: { span: "highlight", register: "buttons", start: "buttons" },
@@ -530,10 +530,10 @@ const quillBg: SlideDef = {
           />
         )}
         {step === 1 && (
-          <QuillFeature m={{ mark: ["head"], notes: { head: "highlight" }, below: ["head"] }} />
+          <FernlyFeature m={{ mark: ["head"], notes: { head: "highlight" }, below: ["head"] }} />
         )}
         {step === 2 && (
-          <QuillCta
+          <FernlyCta
             m={{ mark: ["ctah", "ctab"], notes: { ctah: "card", ctab: "button" }, below: ["ctab"] }}
           />
         )}
@@ -552,5 +552,5 @@ export const BATCH3_BOX_A: SlideDef[] = [
   bgProp,
   bgGuide,
   colorVsBg,
-  quillBg,
+  fernlyBg,
 ];

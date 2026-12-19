@@ -26,8 +26,9 @@ import {
   Win,
   Fit,
 } from "./kit";
+import { LAND } from "./lec-new";
 import type { SlideDef } from "./kit";
-import { DanPage, QuillHero } from "./mocks";
+import { DanPage, FernlyHero } from "./mocks";
 import type { DanStage } from "./mocks";
 
 export const MODULES = [
@@ -46,40 +47,125 @@ export const MODULES = [
 ];
 const ICON = 64;
 
+const coverChips: { t: string; x: number; y: number; d: number }[] = [
+  { t: "color", x: 1000, y: 120, d: 0 },
+  { t: "margin", x: 1710, y: 300, d: 1.2 },
+  { t: "flex", x: 1040, y: 820, d: 2.1 },
+  { t: "grid", x: 1740, y: 760, d: 0.7 },
+  { t: "font-size", x: 1480, y: 90, d: 1.8 },
+];
+
 const cover: SlideDef = {
   title: "CSS — Presentation slides",
   steps: 1,
   render: (_s, n) => (
     <Slide tone="red" module="iti-css-course" n={n} bare>
-      <div className="absolute left-[150px] top-[220px] z-10">
+      {/* soft light orbs */}
+      <div className="absolute inset-0 overflow-hidden">
+        <div className="absolute -right-40 -top-40 h-[760px] w-[760px] rounded-full bg-white/10 blur-2xl" />
+        <div className="absolute -bottom-52 left-[420px] h-[620px] w-[620px] rounded-full bg-black/20 blur-3xl" />
+      </div>
+
+      <div className="absolute left-[150px] top-[200px] z-10">
         <div className="kick opacity-90">ITI Menoufia · Presentation slides</div>
-        <div className="slide-title-xl mt-4" style={{ fontSize: 420, lineHeight: 0.85 }}>
-          CSS
+        <div className="relative mt-2">
+          <div
+            className="slide-title-xl"
+            style={{
+              fontSize: 380,
+              lineHeight: 0.85,
+              textShadow: "16px 16px 0 rgba(255,255,255,.16), 32px 32px 0 rgba(255,255,255,.08)",
+            }}
+          >
+            CSS
+          </div>
         </div>
-        <p className="mt-10 w-[820px] text-[42px] font-semibold leading-tight opacity-95">
+        <p className="mt-14 w-[820px] text-[44px] font-semibold leading-tight">
           Cascading Style Sheets, from first rule to layout.
         </p>
+        <div className="mt-8 flex gap-4">
+          {["Selectors", "Box model", "Layout"].map((t) => (
+            <span
+              key={t}
+              className="rounded-full border border-white/40 px-6 py-2 font-mono text-[24px] font-bold"
+            >
+              {t}
+            </span>
+          ))}
+        </div>
       </div>
-      <div className="absolute right-[120px] top-[210px] z-10 w-[640px]">
-        <div className="absolute -left-10 top-10 h-full w-full rounded-[56px_20px_20px_20px] bg-white/10" />
-        <div className="absolute -left-5 top-5 h-full w-full rounded-[56px_20px_20px_20px] bg-white/15" />
-        <Panel title="course.css" className="dk relative">
-          <div className="p-9">
-            <Code
-              size={34}
-              code={`body {
-  font-family: "DM Sans";
-  color: #1f2230;
-}
 
-h1 {
-  color: #e0393e;
-  font-size: 62px;
-}`}
-            />
+      {/* the same page, before and after CSS */}
+      <div className="absolute right-[170px] top-[160px] z-10 w-[640px]">
+        <div className="loop-bob">
+          <Panel
+            title="course.css"
+            className="dk absolute left-[270px] top-[500px] z-20 w-[400px]"
+            style={{ transform: "rotate(2deg)" }}
+          >
+            <div className="p-7">
+              <Code
+                size={26}
+                code={`h1 {\n  color: #e0393e;\n  font-size: 62px;\n}`}
+                className="type-in"
+              />
+            </div>
+          </Panel>
+          <div
+            className="relative z-10 overflow-hidden rounded-[26px] bg-white shadow-[0_50px_100px_-30px_rgba(0,0,0,.55)]"
+            style={{ width: 600, height: 600, marginLeft: 0 }}
+          >
+            <div className="flex h-[56px] items-center gap-3 bg-[#f0eded] px-6">
+              <span className="dots">
+                <i />
+                <i />
+                <i />
+              </span>
+              <span className="font-mono text-[18px] font-bold text-[#8a8484]">index.html</span>
+            </div>
+            {/* after: styled */}
+            <div className="loop-morph-in absolute inset-x-0 bottom-0 top-[56px] bg-[#fff8f1] p-9">
+              <div
+                className="h-[210px] rounded-[18px]"
+                style={{
+                  backgroundImage: LAND,
+                  backgroundSize: "cover",
+                  backgroundPosition: "center",
+                }}
+              />
+              <div className="mt-6 font-display text-[50px] font-extrabold leading-[1.05] text-[#1f2230]">
+                Wake up to the desert sun
+              </div>
+              <div className="mt-3 text-[22px] leading-snug text-[#6b6670]">
+                Quiet stays, long horizons, slow mornings.
+              </div>
+              <div className="mt-5 inline-block rounded-full bg-primary px-8 py-3 text-[22px] font-bold text-white">
+                Book a stay
+              </div>
+            </div>
+            {/* before: unstyled */}
+            <div
+              className="loop-morph-out absolute inset-x-0 bottom-0 top-[56px] bg-white p-9 text-black"
+              style={{ fontFamily: "'Times New Roman', 'Liberation Serif', serif" }}
+            >
+              <div className="text-[44px] font-bold">Wake up to the desert sun</div>
+              <div className="mt-3 text-[24px]">Quiet stays, long horizons, slow mornings.</div>
+              <div className="mt-5 text-[24px] text-[#0000ee] underline">Book a stay</div>
+              <div className="mt-4 text-[20px] text-[#666]">[image]</div>
+            </div>
           </div>
-        </Panel>
+        </div>
       </div>
+
+      {coverChips.map((c) => (
+        <span
+          key={c.t}
+          className="loop-bob absolute z-10 rounded-xl bg-white/95 px-5 py-2 font-mono text-[26px] font-bold text-primary shadow-lg"
+          style={{ left: c.x, top: c.y, animationDelay: `${c.d}s` }}
+        >
+          {c.t}
+        </span>
+      ))}
     </Slide>
   ),
 };
@@ -212,7 +298,7 @@ function MiniPage({ level }: { level: 0 | 1 | 2 }) {
           letterSpacing: st ? -1 : 0,
         }}
       >
-        Quill journal
+        Fernly plant
       </h1>
       <p
         style={{
@@ -315,7 +401,7 @@ const trio: SlideDef = {
               ))}
             </div>
           </div>
-          <Win url="quill.app/index.html" style={{ height: 600 }}>
+          <Win url="fernly.app/index.html" style={{ height: 600 }}>
             <MiniPage level={step as 0 | 1 | 2} />
           </Win>
         </div>
@@ -333,11 +419,11 @@ const invisible: SlideDef = {
         The CSS box model
       </Title>
       <Win
-        url="quill.app"
+        url="fernly.app"
         className="absolute bottom-0 left-0"
         style={{ width: 1500, height: 572 }}
       >
-        <QuillHero m={{ tags: step === 1 ? "boxes" : "none" }} />
+        <FernlyHero m={{ tags: step === 1 ? "boxes" : "none" }} />
       </Win>
       <Pin right={0} y={40} className="pop !text-[24px]" kind="ink">
         {step === 0 ? "what you see" : "what CSS sees"}
@@ -444,11 +530,11 @@ const crucial: SlideDef = {
         The CSS box model
       </Title>
       <Win
-        url="quill.app"
+        url="fernly.app"
         className="absolute bottom-0 left-0"
         style={{ width: 1500, height: 572 }}
       >
-        <QuillHero m={{ tags: "bi" }} />
+        <FernlyHero m={{ tags: "bi" }} />
       </Win>
       <div className="absolute right-0 top-[10px] flex flex-col gap-3">
         <Chip kind="solid">
@@ -488,7 +574,7 @@ const dan: SlideDef = {
             <Chip kind="good">inline</Chip>
           </div>
         </div>
-        <Win url="dans-list.html" style={{ width: 1050, height: 598 }}>
+        <Win url="maya-hikes.html" style={{ width: 1050, height: 598 }}>
           <Fit w={1000} h={520} k={1.05}>
             <DanPage stage={(step === 0 ? "bi" : "grouped") as DanStage} />
           </Fit>
@@ -583,7 +669,7 @@ const props: SlideDef = {
               ))}
             </div>
           </div>
-          <Win url="dans-list.html" style={{ width: 1000, height: 612 }}>
+          <Win url="maya-hikes.html" style={{ width: 1000, height: 612 }}>
             <DanPage
               stage={stage}
               mark={step === 0 ? ["h1", "ol"] : step === 1 ? ["img", "ol"] : ["h1", "img"]}

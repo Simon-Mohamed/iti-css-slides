@@ -210,10 +210,10 @@ const gapGuide = def("Margin and gap guidance — gap", (n) => (
   </S>
 ));
 
-const qNoGap = def("Quill homepage — no gap or margin", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qNoGap = def("Fernly homepage — no gap or margin", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QNav box items />
         <QHero mt={90} />
       </Browser>
@@ -231,10 +231,10 @@ const qNoGap = def("Quill homepage — no gap or margin", (n) => (
   </S>
 ));
 
-const qGapFooter = def("Quill homepage — footer gap", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qGapFooter = def("Fernly homepage — footer gap", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QBottom footer footerRows mt={30} footerGap={14} />
       </Browser>
       <Lab x={100} y={410} c={FX.purple} size={22}>
@@ -485,10 +485,10 @@ const nestSections: SlideDef = {
   ),
 };
 
-const qNested = def("Quill homepage — nested header", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qNested = def("Fernly homepage — nested header", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QNav box items />
         <QHero mt={150} />
       </Browser>
@@ -520,10 +520,10 @@ const qNested = def("Quill homepage — nested header", (n) => (
   </S>
 ));
 
-const qNestedFooter = def("Quill homepage — nested footer", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qNestedFooter = def("Fernly homepage — nested footer", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QBottom footer footerRows mt={30} footerGap={10} />
       </Browser>
       <Lab x={100} y={410} c={FX.purple} size={22}>
@@ -1164,10 +1164,10 @@ const vIcons = def("Vertical centering guidance — flexbox", (n) => (
   </Frame>
 ));
 
-const qMargin = def("Quill homepage — margin", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qMargin = def("Fernly homepage — margin", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <div style={{ border: `4px solid ${FX.red}`, height: 440, margin: "6px 10px" }}>
           <div style={{ border: `4px solid ${FX.blue}`, margin: "0 120px", height: "100%" }}>
             <QNav />
@@ -1184,10 +1184,10 @@ const qMargin = def("Quill homepage — margin", (n) => (
   </S>
 ));
 
-const qVertical = def("Quill homepage — vertical flexbox", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qVertical = def("Fernly homepage — vertical flexbox", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QNav style={{ padding: "10px 60px" }} />
         <div
           style={{
@@ -1222,10 +1222,10 @@ const qVertical = def("Quill homepage — vertical flexbox", (n) => (
   </S>
 ));
 
-const qNoSpace = def("Quill homepage — no space", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qNoSpace = def("Fernly homepage — no space", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QBottom cta mt={30} />
       </Browser>
       <Lab x={70} y={140} c={FX.purple} size={22}>
@@ -1244,10 +1244,10 @@ const qNoSpace = def("Quill homepage — no space", (n) => (
   </S>
 ));
 
-const qPadding = def("Quill homepage — padding", (n) => (
-  <S n={n} module="quill-homepage" title="Quill homepage" lead="">
+const qPadding = def("Fernly homepage — padding", (n) => (
+  <S n={n} module="fernly-homepage" title="Fernly homepage" lead="">
     <div className="relative" style={{ width: 1500, height: 520 }}>
-      <Browser url="quill.app" h={520}>
+      <Browser url="fernly.app" h={520}>
         <QBottom ctaPad mt={30} />
       </Browser>
       <Lab x={120} y={200} c={FX.red} size={22} w={250}>
